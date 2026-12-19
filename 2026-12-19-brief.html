@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fear drains out of the tape, the stress flag switches off; Micron gives back its print — 19 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EC; --ink:#27241D; --muted:#6E6A5E; --faint:#928C7C;
+    --hair:#E4DDCD; --hair-strong:#D8CFB9;
+    --clay:#C9663F; --clay-soft:#E8C4AE; --clay-wash:#F3E5DA;
+    --leading:#5F7355; --leading-wash:#E7ECDF;
+    --hot:#B8862F; --hot-wash:#F1E7CF;
+    --basing:#8A8475; --basing-wash:#EAE5D7;
+    --serif:"Newsreader", Georgia, "Times New Roman", serif;
+    --sans:"Inter", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+  body{font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:700px;margin:0 auto;padding:56px 28px 72px}
+  .kicker,.sec h2,.sec .sub,.tag,.badge,.meta,.cal .d,.foot{font-family:var(--sans)}
+
+  .mast{display:flex;align-items:flex-start;gap:16px;margin-bottom:8px}
+  .spark{flex:0 0 auto;margin-top:8px}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin:0 0 6px}
+  h1.title{font-family:var(--serif);font-weight:500;font-size:42px;line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+  .meta{font-size:13px;color:var(--muted);margin:0}
+  .meta b{color:var(--ink);font-weight:600}
+  .rule{height:2px;background:var(--clay);border:0;margin:22px 0 0;width:64px;border-radius:2px}
+
+  .lede{font-size:22px;line-height:1.5;margin:30px 0 8px;font-weight:400}
+  .lede em{font-style:italic}
+  .tldr{margin:14px 0 0;padding:0;list-style:none}
+  .tldr li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid var(--hair)}
+  .tldr li:last-child{border-bottom:0}
+  .tldr li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+  .tldr b{font-weight:600}
+
+  .sec{display:flex;align-items:center;gap:10px;margin:72px 0 24px}
+  .sec .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .sec h2{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;color:var(--ink)}
+  .sec .sub{font-size:12.5px;color:var(--faint);margin-left:auto;font-weight:500}
+  .sec.hot .dot{background:var(--hot)} .sec.lead .dot{background:var(--leading)}
+  .sec.base .dot{background:var(--basing)} .sec.entry .dot{background:var(--clay)}
+  .sec.plain .dot{background:var(--ink)}
+
+  .grades{display:flex;flex-direction:column;gap:15px;margin:0}
+  .grade-row{display:flex;gap:13px;align-items:baseline}
+  .badge{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:15px;color:#fff;margin-top:2px}
+  .badge.A{background:var(--clay)} .badge.B{background:var(--clay-soft);color:#7a3d22}
+  .badge.C{background:var(--hot-wash);color:#7a5c14;border:1px solid #d8bd7e}
+  .badge.R{background:var(--leading)} .badge.V{background:var(--basing)}
+  .gl{font-size:16px}
+  .gl .lab{font-weight:600;color:var(--ink)} .gl .tk{font-weight:600;color:var(--clay)} .gl .muted{color:var(--muted)}
+
+  .name{padding:40px 0 8px;border-top:1px solid var(--hair)}
+  .name:first-of-type{border-top:0;padding-top:8px}
+  .name .ch{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
+  .name .sdot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;align-self:center}
+  .name.hot .sdot{background:var(--hot)} .name.lead .sdot{background:var(--leading)} .name.base .sdot{background:var(--basing)}
+  .name .nm{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em}
+  .name .px{margin-left:auto;font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .name .tags{display:flex;gap:6px;margin:14px 0 26px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--clay-wash);color:#8a4a2c}
+  .tag.s-hot{background:var(--hot-wash);color:#7a5c14}
+  .tag.s-lead{background:var(--leading-wash);color:#445239}
+  .tag.s-base{background:var(--basing-wash);color:#5d584b}
+
+  .field{margin:0 0 24px}
+  .field .h{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:0;color:var(--ink);margin:0 0 6px}
+  .field .b{font-size:16.5px;line-height:1.6;color:var(--ink);margin:0}
+  .field.read{margin-top:28px}
+  .field.read .h{color:var(--clay)}
+  .field.read .b{font-style:italic;font-size:18px;line-height:1.55}
+
+  .quote{border-left:3px solid var(--clay);background:var(--clay-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:0;font-size:18px;line-height:1.5}
+  .quote .src{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:10px;font-style:normal;line-height:1.5}
+
+  .cal{margin:0}
+  .cal .row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;font-size:16px;border-top:1px solid var(--hair)}
+  .cal .row:first-child{border-top:0}
+  .cal .d{font-weight:600;color:var(--clay);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+
+  .foot{margin-top:50px;padding-top:18px;border-top:1px solid var(--hair-strong);font-size:12.5px;color:var(--faint);line-height:1.6}
+  .foot a{color:var(--clay);text-decoration:none}
+  .foot .nfa{font-style:italic;margin-top:10px;font-family:var(--serif)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <svg class="spark" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g fill="#C9663F"><rect x="11" y="1" width="2" height="22" rx="1"/><rect x="1" y="11" width="22" height="2" rx="1"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(45 12 12)"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(-45 12 12)"/></g></svg>
+    <div>
+      <p class="kicker">AI-Trade · Daily Brief · Macro: neutral (deflationary stress ends after 10 days)</p>
+      <h1 class="title">Fear drains out of the tape, the stress flag switches off; Micron gives back its print</h1>
+      <p class="meta"><b>19 December 2026</b> · 68 names · benchmark <b>QQQ</b> · data US stocks: Fri 18 Dec close · crypto: Sat 19 Dec ~06:00 UTC · published 06:06 UTC</p>
+    </div>
+  </header>
+  <hr class="rule">
+
+  <p class="lede">Friday closed a strong week. The S&P 500 rose 1.46% to 7,301.33 and the Nasdaq 1.92%. Over three days the S&P gained 5.9%, its best run since April 2025 (Reuters). The chip index was flat, because Micron fell 6.2% the day after a clean beat. The VIX closed at 17.39, its lowest since 4 November. That one change ended the <em>deflationary stress</em> flag after 10 days. Credit and the dollar still lean the stressed way, so read this as a calmer tape, not an all-clear.</p>
+  <ul class="tldr">
+    <li><b>Macro gate: deflationary stress → neutral (a change, not an all-clear).</b> The VIX fell to 17.39 (20.4 the day before), under the gate's line of 20. The other two legs did not move: high-yield spreads 3.71% (3.89%), still +0.25 pt over 50 days, and the dollar 5.5% above its 200-day (5.2%). FRED data, so the read is on the real series.</li>
+    <li><b>A broad up day on a record options expiry.</b> S&P +1.46%, Nasdaq +1.92%, Dow +1.23%, Russell 2000 +0.72%, SOX +0.14%. About $8.3tn of options expired, the largest on record (Reuters, citing Asym Research). For the week: Nasdaq +5.5%, SOX +11.2%.</li>
+    <li><b>Micron −6.2% to $806.37</b>, down almost 10% at the low, then closed near the session high. The call flagged weaker near-term NAND demand; SanDisk −4.4%, Western Digital −3.9%. Targets moved both ways (JPM $1,540→$1,075, BofA $950→$1,100). It closed $4 over its 200-day.</li>
+    <li><b>Ten status flips.</b> To Leading: Tesla, Constellation, Cipher. To Neutral: CoreWeave, KLA, Qualcomm, Arm, GE Vernova (from Basing), AMD and Amazon (from Leading, one day after their upgrade). Arista is the only Overheated name, at a 52-week high.</li>
+    <li><b>Bitcoin +6% to ~$47,050</b> on a short squeeze: $194mn of the $224mn liquidated were bets against it (CoinGlass via Crypto Economy). It stays cold, $13k under the $60K line Visser named.</li>
+  </ul>
+
+  <div class="sec entry"><span class="dot"></span><h2>Entry Watchlist</h2><span class="sub">momentum gates + fundamental triggers</span></div>
+  <div class="grades">
+    <div class="grade-row"><span class="badge B">B</span><span class="gl"><span class="lab">Leader, extended above its short-term averages (Entegris PEG ~0.96, cycle-sensitive)</span> &nbsp; <span class="tk">ENTG</span></span></div>
+    <div class="grade-row"><span class="badge C">C</span><span class="gl"><span class="lab">Strong run — waiting for a pullback did not help historically (Arista PEG ~0.97)</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge R">R</span><span class="gl"><span class="lab">Re-rating — at its 52-week high, forward EPS +16% in 60 days, earnings-led</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge V">V</span><span class="gl"><span class="lab">BTC — cheap (MVRV 0.92), not yet above its 200-day (~$69.0k)</span> &nbsp; <span class="tk">BTC</span></span></div>
+  </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>Market backdrop</h2><span class="sub">Friday 18 December</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Tape · What happened</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">The tape</p><p class="b">Fri 18 Dec: S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Dow 49,574.63 (+1.23%), Russell 2000 2,687.17 (+0.72%), SOX 10,194.41 (+0.14%) (Reuters). All 11 sectors rose. Reuters: buyers went back into beaten-down stocks after a two-month sell-off, and tax-loss selling slowed. VIX 17.39 (−14.7% on the day, −25% on the week). 10-year yield ~4.98%, flat; 2-year ~4.81% (CNBC). Gold −1.1% to ~$3,654 (Trading Economics). Volume 27bn shares vs a 20bn average, on the record ~$8.3tn options expiry; the close was not unusually volatile.</p></div>
+      <div class="field"><p class="h">Macro data</p><p class="b">Jobless claims (Thu) 181k vs ~195k expected; the 4-week average of 187k is the lowest since 1969 (Labor Dept). Reuters notes cyberattacks on benefit systems in 17+ states may distort filings. University of Michigan sentiment 56.4 vs 55.7 expected. <b>November import prices +0.8% vs −0.2% expected, +9.7% a year, the most since June 2022</b> (CNBC). NY Fed's Williams said shifting inflation drivers call for tighter policy (Reuters); markets price about two more hikes in 2027 (CNBC). Our growth/inflation reading stays <em>unclear</em>.</p></div>
+      <div class="field"><p class="h">Macro regime</p><p class="b">The gate fired <em>deflationary stress</em> for 10 days because three things held at once: credit worsening, the dollar strong, the VIX over 20. On Friday the VIX dropped out, so the label is now <em>neutral</em>. In the wiki framework (capital-rotation-framework), stress is the path where a rotation into bitcoin fails; neutral means no clear read. Two of the three legs still point at stress: high-yield spreads 3.71% are still wider than 50 days ago, and the dollar is 5.5% above its 200-day. A calmer VIX after a 25% weekly drop can reverse quickly. The backtest says neither state is a trade signal (regime-signal-backtest).</p></div>
+      <div class="field"><p class="h">Earnings and events</p><p class="b"><b>Micron, day two.</b> The 17 Dec numbers stand (revenue $63.61bn, FQ2 guide $68.0bn; see yesterday). What the market traded Friday was the call: management said export licensing, data-centre financing rules and weak consumer markets hit the outlook, with "a more pronounced impact on near-term NAND demand" (Reuters, call transcripts). First-half capex ~$24bn vs ~$25bn before, called timing; a $25bn New York packaging plant; HBM4 shipments pass HBM3e in early 2027. That is why the NAND names fell harder than the DRAM story would suggest. On <b>F2</b> (memory pricing) this stays <em>intact</em>: nothing in the call says DRAM contract prices are falling. The soft spot is NAND and phones, already noted in the wiki. No hyperscaler capex statement in the window (<b>F3</b> quiet). <b>Anthropic</b> rose 12.8% to $155.07 before it joins the Nasdaq-100 on Monday; estimates of index buying range from ~$4.6bn (Bloomberg Intelligence) to ~$12.7bn (JPMorgan). No data found on Friday's actual rebalance flows.</p></div>
+      <div class="field"><p class="h">What the smart money is saying (from the wiki)</p><p class="b"><b>Visser (6 Dec)</b> argued for a V-shaped bottom, with the Fed as the cap. The wiki keeps the odds at shakeout 30 / grind 40 / reset 30, and named the tells: SPY/QQQ back over their 200-days, and high-yield spreads over 4% as the bear case. Spreads are 3.71%, under that line; the S&P is still 6.6% below its high. <b>Steno vs Bittel (wiki, 17 Dec):</b> Steno's case rests on falling inflation. Friday's import-price print (+0.8% in a month) is a data point against it, and on the side of the Fed hawks. One print, not a trend.</p></div>
+    </div>
+  <div class="sec hot"><span class="dot"></span><h2>Run Too Hot</h2><span class="sub">strong, but stretched</span></div>
+    <div class="name hot">
+      <div class="ch"><span class="sdot"></span><span class="nm">ANET · Arista Networks</span><span class="px">$226.20</span></div>
+      <div class="tags"><span class="tag s-hot">Overheated</span><span class="tag">Entry C</span><span class="tag">+3.0%</span><span class="tag">52-week high</span><span class="tag">re-rating: earnings-led</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Closed at a new 52-week high, the only Overheated name in the book. Thursday's +7.6% did not show in yesterday's brief (its data was Wednesday's), so two days add ~11%. Forward EPS estimates rose 16% in 60 days while the forward P/E rose only 6% — the stock got cheaper per dollar of expected profit as it rose (watchlist row R). Heat 86 (heat: 0 = far below its highs and 50-day, historically damaged; 100 = a strong run near its highs, historically no extra pullback risk), momentum 90 (strength of the recent up-move).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">A director sold ~$1mn of stock (Investing.com, 18 Dec) — small, but at the high. RSI 68, ~16% above its 21-day average and 30% above its 200-day, so a normal pullback has a long way to fall before support. The wiki's last capture is from October (purchase commitments, S&P 100 add).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~37, next-year EPS growth ~39%, forward PEG ~0.97 (price/earnings divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite). Fairly to cheaply priced for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">Estimates are rising faster than the price, which is the strongest form of a re-rating. The market is paying for the growth, not yet for more than it. The open item is whether 2027 AI-networking orders keep that pace; no new company guide since October.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">52-week high $226.20 (today's close). 21-day ~$196, 50-day ~$187, 200-day ~$174. Normal daily swing ≈ $12.05 (5.3%); two swings down (~$202) is where ordinary noise reaches.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry grade C: a strong, one-sided run. Historically, new highs were the best entry of the rules tested, and waiting for a pullback did not help. The risk is the distance to support: the 21-day is ~2.5 normal days below. Favours holders; a new position here carries normal-swing risk of ~5% a day with no cushion until the ~$196 area.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Leadership that earns its price: estimates up 16%, P/E up 6%.</p></div>
+    </div>
+  <div class="sec lead"><span class="dot"></span><h2>Leading</h2><span class="sub">strong and healthy — or newly so</span></div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">MU · Micron</span><span class="px">$806.37</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">−6.2%</span><span class="tag">dip bought</span><span class="tag">on the 200-day</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">The dip was bought: it traded 1.5 normal days under Thursday's close and finished in the top 13% of the range (almost −10% intraday, Reuters). Morgan Stanley ($1,080→$1,000, Overweight) called data-centre strength "the true signal"; BofA raised to $1,100 from $950; Susquehanna holds $1,750 and sees upside from the January HBM price reset. Median target $1,300 (49 analysts, Reuters).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Management flagged weaker near-term NAND demand and named export licensing and data-centre financing rules as drags. JPMorgan cut to $1,075 from $1,540. Still 34% under its 52-week high. The swing is 1.3× its usual size.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~3.9, next-year EPS growth ~14%, forward PEG ~0.28 — cheap only if the structural-demand view holds; F2 (memory pricing) is still intact. Cycle-sensitive: a low P/E here can also mean near-peak earnings.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">An 87% margin and a $68bn guide say pricing is not rolling over (wiki memory-chips, 17 Dec). The market's question is 2028, not this quarter: ~half of FY28 volume is contracted. At ~4× forward earnings, the price assumes the cycle turns.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">200-day ~$802 (the close is $4 above it — the line the wiki named as the falsifier if it breaks and holds). 50-day ~$792, 21-day ~$751. Normal daily swing ≈ $64.90 (8.0%), so the 200-day is 0.06 of a normal day away; two swings down is ~$677.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry grade D: the 50-day sits just under the 200-day, a lagging-average effect. Model: heat 19, mid; status still Leading. The 200-day is inside one ordinary day's noise, so a close under it means little on one day; several closes under it would match the wiki's falsifier. Balanced: the fundamentals argue for patience, the tape has not confirmed.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Sell the news, then buy the dip — the 200-day is still the referee.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">TSLA · Tesla</span><span class="px">$393.33</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+4.6%</span><span class="tag">flip: Basing → Leading</span><span class="tag">back over the 200-day</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Momentum jumped 57 points to 77; closed at the top of its range (0.97). Back over the 200-day (~$379) and the 50-day (~$382) — the line it lost on 7 Dec when the SpaceX merger talks ended (−10.4%). Outlets cite the growth rebound and hopes for a California driverless permit; Seaport raised its target to $483 from $475 (Yahoo; date unverified).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news; the permit hope is not a filing. 12-month return still negative, so it fails the absolute momentum gate. 20% under its 52-week high. Swing 1.2× its usual.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~182, next-year EPS growth ~25%, forward PEG ~7.3. Expensive vs its growth — priced for perfection.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The value case is robotaxi and Optimus, not car earnings (wiki tesla-tsla). The price already assumes a large part of that future; Q3 had flat revenue and a storage miss (21 Oct).</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$382 and 200-day ~$379 (now support; IA called ~$380 the key level in September–October). 21-day ~$378. 52-week high ~$489. Normal daily swing ≈ $18.48 (4.7%); the 200-day is ~0.8 of a normal day below.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry grade D on the 12-month return, not on price. The price agrees again: over all three averages. A close back under ~$379 undoes Friday's flip. Constructive while it holds the $378–382 cluster; the valuation leaves little room for a miss.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Back above the line it lost on 7 Dec. The trend is back; the valuation never left.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">CEG · Constellation Energy</span><span class="px">$273.67</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+2.1%</span><span class="tag">flip: Basing → Leading</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Two-day gain ~8.6% (Thursday's +6.4% did not show yesterday). Closed just over its 200-day (~$272) and in the top fifth of the range. Momentum 62.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news found. 12-month return still negative and the lows are still falling, so the absolute gate fails. 25% under its 52-week high.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~20, next-year EPS growth ~6%, forward PEG ~3.7. Expensive vs its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The case is nuclear power for data centres (wiki nuclear-and-fusion-power). The wiki's own page is thin (last base record October). Low growth at ~20× means the price already discounts steady contract wins.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">200-day ~$272 (just under the close), 50-day ~$259, 21-day ~$251. 52-week high ~$364. Normal daily swing ≈ $11.98 (4.4%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D. The 15 Dec test (a close over the 21-day, ~$247) is met, and the price now sits on the 200-day. A close back under ~$272 is ordinary noise; under the 50-day (~$259) would undo the turn. Conviction low: no news, expensive.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A turn on price alone. The 200-day is one ordinary day away either way.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">CIFR · Cipher Mining</span><span class="px">$7.84</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+5.4%</span><span class="tag">flip: Basing → Leading</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Momentum +24 to 59. Back over the 50-day (~$7.54) and the 21-day (~$6.97). The miners rose 3–5% with bitcoin on Friday (CryptoTimes). Wiki: first HPC lease revenue ($5.9M, Q3) and a ~$9.1B 20-year Barber Lake lease with an unnamed AI lab.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news found. Still 51% under its 200-day (~$16.10) and 73% under its 52-week high. Q3 revenue fell 63% a year; net income came from a non-cash warrant gain (wiki, 2 Nov).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~336, next-year EPS growth ~104%, forward PEG ~3.2. Expensive vs its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The bet is that contracted HPC rent replaces mining income. The book (~$9.1B at Barber Lake, unverified total) is large against the market value, but it starts paying over years and needs financing. Not yet priced as a landlord.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$7.54, 21-day ~$6.97, 200-day ~$16.10. Normal daily swing ≈ $0.91 (11.6%) — the 50-day is a third of one ordinary day below.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D: far below the 200-day. A Leading status on a stock this volatile is a short-term read. Speculative; no setup on the model's terms until the price is much nearer the 200-day.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A bounce with bitcoin and the neoclouds; the lease story is the reason to watch, not the tape.</p></div>
+    </div>
+  <div class="sec base"><span class="dot"></span><h2>Oversold / Basing</h2><span class="sub">weak or turning — not yet confirmed</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">CRWV · CoreWeave</span><span class="px">$55.51</span></div>
+      <div class="tags"><span class="tag s-base">Neutral</span><span class="tag">Entry D</span><span class="tag">+7.6%</span><span class="tag">flip: Basing → Neutral</span><span class="tag">leaves the Nasdaq-100 Monday</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Up on its last day in the Nasdaq-100: the forced index selling met buyers. Closed in the top 6% of its range and back over the 50-day (~$53). New Street started coverage at Strong Buy, $75 target (Investing.com, 18 Dec). A $4.3bn investment-grade loan facility closed earlier in the week (Unusual Whales, unverified).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">60% under its 52-week high and 34% under its 200-day. Forward P/E negative. The wiki still lists record credit stress (5-year CDS ~1,452bp, 25 Nov) and a $3bn equity raise at $60 (7 Dec).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E negative; growth ~57%, but no positive earnings, so the PEG screen doesn't apply.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">A large contracted backlog, funded by debt (wiki). The question is customer demand and the cost of funding, not the size of the book. Not priced for success.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$53 (just reclaimed), 21-day ~$48, 200-day ~$84. The 7 Dec raise price, $60, is ~1 normal day up. Normal daily swing ≈ $5.23 (9.4%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D. On 17 Dec the brief said to watch the price after the index exit, not before. Friday passed that test on the day itself; Monday is the first session outside the index. Speculative; the $60 raise price is the next test.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">It rose into the index exit. Monday shows whether that was flows or demand.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">BTC · Bitcoin</span><span class="px">$47,052</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">+6.0%</span><span class="tag">cold</span><span class="tag">short squeeze</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">+6% overnight to ~$47,050 (high $47,279, Cryptonews). The low was ~$42,500 on 16 Dec. Most of the forced selling was by short sellers ($194mn of $224mn, CoinGlass via Crypto Economy). MVRV 0.92: the average holder is under water, the zone where past bear markets ended (3 of 4 times).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Heat 5, cold — names this far below their highs historically fell further. Spot ETFs saw ~$1.06bn of net outflows 10–16 Dec (unverified, user post on OKX); miner revenue at a record low (Investing.com). A squeeze is a positioning event, not new demand. Swinging 2.3× its usual.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">Visser (wiki, 12 Dec): bitcoin as the trust asset, with no catalyst before 2027 (a Fed that stops hiking, a post-quantum plan, the halving). His confirmation test is a reclaim of $60K and the 200-day.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$49,980, 50-day ~$60,850, 200-day ~$69,000. 52-week high ~$86,600. Normal daily swing ≈ $3,047 (6.5%); the 21-day is one ordinary day up.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Value row: cheap, price not confirmed — the rule waits for a close above the 200-day (~$69.0k), 47% up. The 21-day (~$50k) is the first test for this bounce. Favours waiting for price confirmation; the value read is real, the trend is not.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Cheap and squeezed higher. Cheap is not yet confirmed.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>Entry watchlist notes</h2><span class="sub">entry grades are a timing lens, not a verdict</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Grades · What moved</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Leaders</p><p class="b">Two names pass both momentum gates: <b>B</b> Entegris, <b>C</b> Arista. AMD and Amazon fell from B and A to D. Their prices rose; others rose more, so their relative-strength rank slipped to the middle. The letter says where the price sits against its short-term averages, not a rank.</p></div>
+      <div class="field"><p class="h">Strong and still cheap-ish</p><p class="b">Entegris (B, PEG ~0.96, cycle-sensitive). Nothing on the 'leading but pricey' side.</p></div>
+      <div class="field"><p class="h">Re-rating (row R)</p><p class="b">Arista: within 0% of its 52-week high, forward EPS +16.3% in 60 days, forward P/E +6.3% — earnings-led. Thresholds are judgement, not backtested; forward-EPS history starts 15 Jun 2026.</p></div>
+      <div class="field"><p class="h">Cheap for its growth, and the price agrees</p><p class="b">Arista (C, PEG ~0.97), Broadcom (PEG ~0.23, 6% over its 200-day ~$368), AMD (PEG ~0.25, 12% over ~$452).</p></div>
+      <div class="field"><p class="h">Cheap for its growth, price not confirmed</p><p class="b">Closest to a close back above the 200-day: Coherent (~$297, 1.1% up), Qualcomm (~$171, 1.2%; lows still falling), Dell (~$367, 3.6%), Bloom (~$227, 6.8%). Nvidia, Lam, Applied, Alphabet, TSMC stay cold and 12–41% away.</p></div>
+      <div class="field"><p class="h">Bitcoin value read</p><p class="b">Cheap (MVRV 0.92; low 0.83 on 5 Dec), not yet above its 200-day (~$69.0k).</p></div>
+      <div class="field"><p class="h">Caveat</p><p class="b">Grades run on the exported trend fields (200-day, 50/200 cross, 12-month momentum, EMA-based pullback zone). A timing lens, not a verdict on the business.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>What changed today</h2><span class="sub">Fri 18 Dec close vs Thu 17 Dec close</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Changes · Signal changes</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Status flips</p><p class="b">Tesla, Constellation, Cipher Basing → Leading. CoreWeave, KLA, Qualcomm, Arm, GE Vernova Basing → Neutral. AMD, Amazon Leading → Neutral. Now 15 Leading, 1 Overheated, 12 Neutral, 40 Basing.</p></div>
+      <div class="field"><p class="h">Biggest moves</p><p class="b">Up: Eos +14.7% (outlets show +7–8% intraday; the close is not confirmed in a second source), Arweave +11.3%, Uniswap +11.2%, Solana +9.3%, Bittensor +8.9%, NEAR +8.7%, CleanSpark +8.4%, CoreWeave +7.6%, IREN +7.5%, Zcash +7.5%, MARA +7.2%, Bitcoin +6.0%. Down: Micron −6.2%, Applied Opto −4.9%, SanDisk −4.4%, Western Digital −3.9%, Seagate −2.7%. No name moved two normal daily swings; the largest were Uniswap 1.4 and Arweave 1.3. No cause found for the altcoin moves beyond the bitcoin squeeze.</p></div>
+      <div class="field"><p class="h">Other notes</p><p class="b"><b>Data catch-up:</b> yesterday 29 stocks showed Wednesday prices. Their Thursday moves, now in the file: CoreWeave +9.4%, Arista +7.6%, Constellation +6.4%, among others. GE Vernova: doubled dividend and $20bn buyback (16 Dec); Citi upgrade, $988 target; Morgan Stanley cut to $1,250 from $1,350 (Zacks, 17–18 Dec). Arm's 16 Dec +9.2% was on an Anthropic hardware-standard partnership (CTOL). Nvidia: nothing new after the hearing; the BIS remote-access savings clause needs physical shipments delivered by 21 Dec (Arnold &amp; Porter).</p></div>
+      <div class="field"><p class="h">Quiet today</p><p class="b">NVDA, AVGO, AMD, AMZN, GOOGL, TSM, ASML, AMAT, LRCX, KLAC, INTC, QCOM, ARM, MRVL, ALAB, COHR, LITE, GLW, ENTG, DELL, VRT, SNDK, WDC, STX, AAOI, GEV, ETN, POWL, BE, ENR.DE, NEE, FSLR, ENPH, FLNC, NXT, EOSE, SOLS, WOLF, Q, MP, USAR, CC, UUUU, STLD, NBIS, IREN, CLSK, MARA, HOOD, CRCL, KRE, ALL, TRV, CB, SOL, ZEC, NEAR, UNI, AR, HYPE, TAO.</p></div>
+    </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>What the Smart Money Is Saying</h2></div>
+  <blockquote class="quote">“Bitcoin is the S&amp;P 500 of the future.”<span class="src">— Jordi Visser on Pompliano, 12 Dec (wiki bitcoin). His own test is a reclaim of $60K and the 200-day; Friday's squeeze took it to ~$47k.</span></blockquote>
+
+  <div class="sec plain"><span class="dot"></span><h2>Catalyst Calendar</h2><span class="sub">next ~2 weeks</span></div>
+  <div class="cal">
+    <div class="row key"><span class="d">Mon 21 Dec</span><span><b>Nasdaq-100 changes take effect</b> before the open: Anthropic in (Fast Entry), CoreWeave out (Nasdaq). BIS remote-access savings-clause delivery deadline (Arnold &amp; Porter).</span></div>
+    <div class="row"><span class="d">Tue 22 Dec</span><span>Conference Board consumer confidence (unverified, single calendar).</span></div>
+    <div class="row key"><span class="d">Wed 23 Dec</span><span>Q3 GDP third estimate and November personal income / PCE, 08:30 ET (BEA; PCE date per CNBC and Trading Economics calendars).</span></div>
+    <div class="row"><span class="d">Thu 24 Dec</span><span>US early close, 13:00 ET (unverified).</span></div>
+    <div class="row"><span class="d">1 Jan</span><span>Annual HBM price reset (Micron call, secondary source).</span></div>
+    <div class="row"><span class="d">early Jan</span><span>FOMC minutes of the December meeting (date not confirmed).</span></div>
+    <div class="row"><span class="d">by 11 Jan</span><span>Virginia SCC decision on NextEra–Dominion.</span></div>
+    <div class="row"><span class="d">27 Jan</span><span>Next FOMC decision (Federal Reserve).</span></div>
+  </div>
+
+  <footer class="foot"><b>How to read this:</b> Neutral, balanced read — bull and bear side by side. The <b>Setup</b> lines are opinions on risk/reward and timing to weigh for yourself, not directives; the call is yours.<br><br><b>Score key:</b> <b>Heat</b> 0 = far below its highs and its 50-day (damaged; such names historically fell further), 100 = a strong run near its highs (historically no extra pullback risk). <b>Momentum</b> = strength of the recent up-move. <b>Status</b>: Leading = strong and healthy; Overheated = strong and stretched (not a pullback signal); Basing = weak, not yet a bottom; Neutral = no clear signal. <b>ATR</b> = the name's normal daily swing. <b>Forward PEG</b> = forward P/E divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite.<br><br><b>Sources:</b> Signal-Model signal file (US: Fri 18 Dec close; crypto ~06:00 UTC 19 Dec; published 06:06 UTC), FRED, Investing wiki (capital-rotation-framework, ai-trade-rotation, bittel-vs-steno-macro-2026-12, memory-chips, arista-networks-anet, tesla-tsla, constellation-energy-ceg, cipher-cifr, coreweave-crwv, bitcoin, regime-signal-backtest), Reuters, CNBC, Labor Dept, Trading Economics, Investing.com, Benzinga, Motley Fool and TradingKey (Micron call), Yahoo Finance, Zacks, CoinGlass, Cryptonews, Crypto Economy, CryptoTimes, Unusual Whales, CTOL, Arnold &amp; Porter, Nasdaq, ceoeconomy (closing prices). Unverified or conflicting: Eos close (+14.7% file vs +7–8% intraday press); options-expiry size ($8.3tn Reuters vs $5.1tn elsewhere); CoreWeave loan facility; Seaport Tesla target date; BTC ETF outflows; consumer-confidence date; early close; FOMC minutes date.<div class="nfa">Not financial advice — this surfaces signals to inform your own decisions.</div></footer>
+</div>
+</body>
+</html>
