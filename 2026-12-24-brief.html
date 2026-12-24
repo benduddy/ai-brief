@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chips bounce a third of the way back; rare earths jump, then a truce — 24 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EC; --ink:#27241D; --muted:#6E6A5E; --faint:#928C7C;
+    --hair:#E4DDCD; --hair-strong:#D8CFB9;
+    --clay:#C9663F; --clay-soft:#E8C4AE; --clay-wash:#F3E5DA;
+    --leading:#5F7355; --leading-wash:#E7ECDF;
+    --hot:#B8862F; --hot-wash:#F1E7CF;
+    --basing:#8A8475; --basing-wash:#EAE5D7;
+    --serif:"Newsreader", Georgia, "Times New Roman", serif;
+    --sans:"Inter", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+  body{font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:700px;margin:0 auto;padding:56px 28px 72px}
+  .kicker,.sec h2,.sec .sub,.tag,.badge,.meta,.cal .d,.foot{font-family:var(--sans)}
+
+  .mast{display:flex;align-items:flex-start;gap:16px;margin-bottom:8px}
+  .spark{flex:0 0 auto;margin-top:8px}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin:0 0 6px}
+  h1.title{font-family:var(--serif);font-weight:500;font-size:42px;line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+  .meta{font-size:13px;color:var(--muted);margin:0}
+  .meta b{color:var(--ink);font-weight:600}
+  .rule{height:2px;background:var(--clay);border:0;margin:22px 0 0;width:64px;border-radius:2px}
+
+  .lede{font-size:22px;line-height:1.5;margin:30px 0 8px;font-weight:400}
+  .lede em{font-style:italic}
+  .tldr{margin:14px 0 0;padding:0;list-style:none}
+  .tldr li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid var(--hair)}
+  .tldr li:last-child{border-bottom:0}
+  .tldr li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+  .tldr b{font-weight:600}
+
+  .sec{display:flex;align-items:center;gap:10px;margin:72px 0 24px}
+  .sec .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .sec h2{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;color:var(--ink)}
+  .sec .sub{font-size:12.5px;color:var(--faint);margin-left:auto;font-weight:500}
+  .sec.hot .dot{background:var(--hot)} .sec.lead .dot{background:var(--leading)}
+  .sec.base .dot{background:var(--basing)} .sec.entry .dot{background:var(--clay)}
+  .sec.plain .dot{background:var(--ink)}
+
+  .grades{display:flex;flex-direction:column;gap:15px;margin:0}
+  .grade-row{display:flex;gap:13px;align-items:baseline}
+  .badge{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:15px;color:#fff;margin-top:2px}
+  .badge.A{background:var(--clay)} .badge.B{background:var(--clay-soft);color:#7a3d22}
+  .badge.C{background:var(--hot-wash);color:#7a5c14;border:1px solid #d8bd7e}
+  .badge.R{background:var(--leading)} .badge.V{background:var(--basing)}
+  .gl{font-size:16px}
+  .gl .lab{font-weight:600;color:var(--ink)} .gl .tk{font-weight:600;color:var(--clay)} .gl .muted{color:var(--muted)}
+
+  .name{padding:40px 0 8px;border-top:1px solid var(--hair)}
+  .name:first-of-type{border-top:0;padding-top:8px}
+  .name .ch{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
+  .name .sdot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;align-self:center}
+  .name.hot .sdot{background:var(--hot)} .name.lead .sdot{background:var(--leading)} .name.base .sdot{background:var(--basing)}
+  .name .nm{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em}
+  .name .px{margin-left:auto;font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .name .tags{display:flex;gap:6px;margin:14px 0 26px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--clay-wash);color:#8a4a2c}
+  .tag.s-hot{background:var(--hot-wash);color:#7a5c14}
+  .tag.s-lead{background:var(--leading-wash);color:#445239}
+  .tag.s-base{background:var(--basing-wash);color:#5d584b}
+
+  .field{margin:0 0 24px}
+  .field .h{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:0;color:var(--ink);margin:0 0 6px}
+  .field .b{font-size:16.5px;line-height:1.6;color:var(--ink);margin:0}
+  .field.read{margin-top:28px}
+  .field.read .h{color:var(--clay)}
+  .field.read .b{font-style:italic;font-size:18px;line-height:1.55}
+
+  .quote{border-left:3px solid var(--clay);background:var(--clay-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:0;font-size:18px;line-height:1.5}
+  .quote .src{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:10px;font-style:normal;line-height:1.5}
+
+  .cal{margin:0}
+  .cal .row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;font-size:16px;border-top:1px solid var(--hair)}
+  .cal .row:first-child{border-top:0}
+  .cal .d{font-weight:600;color:var(--clay);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+
+  .foot{margin-top:50px;padding-top:18px;border-top:1px solid var(--hair-strong);font-size:12.5px;color:var(--faint);line-height:1.6}
+  .foot a{color:var(--clay);text-decoration:none}
+  .foot .nfa{font-style:italic;margin-top:10px;font-family:var(--serif)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <svg class="spark" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g fill="#C9663F"><rect x="11" y="1" width="2" height="22" rx="1"/><rect x="1" y="11" width="22" height="2" rx="1"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(45 12 12)"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(-45 12 12)"/></g></svg>
+    <div>
+      <p class="kicker">AI-Trade · Daily Brief · Macro: neutral</p>
+      <h1 class="title">Chips bounce a third of the way back; rare earths jump, then a truce</h1>
+      <p class="meta"><b>24 December 2026</b> · 68 names · benchmark <b>QQQ</b> · data US stocks: Wed 23 Dec close (two sessions vs the last snapshot) · crypto ~06:00 UTC 24 Dec · published 06:06 UTC</p>
+    </div>
+  </header>
+  <hr class="rule">
+
+  <p class="lede">Our feed caught up: today's numbers cover two sessions, Tuesday's chip sell-off and Wednesday's partial bounce. On Wednesday the S&P 500 rose 0.8% to 7,378 and the chip index rose 1.75%, back about a third of Tuesday's 4.6% fall (Nasdaq.com). Optical, neocloud and chip-tool names still ended the two days 5–10% lower. Rare-earth names went the other way on reports that China may curb exports in reply to the chip bill. Late Wednesday the White House extended the US–China trade truce by six months, with eased rare-earth controls (AP).</p>
+  <ul class="tldr">
+    <li><b>Two sessions in one.</b> Mon close → Wed close: Nvidia −0.4% (≈+4.4% Wed after Tuesday's fall), Broadcom flat, AMD −3.4%. Losers: Cipher −9.5%, IREN −8.6%, Fluence −8.2%, Lumentum −8.1%, Coherent and AAOI −8.0%. Winners: MP Materials +14.0%, Energy Fuels +12.5%, USA Rare Earth +7.3%.</li>
+    <li><b>Truce extended to 10 Jul 2027</b> (Bessent/Greer statement, 23 Dec, AP). Tariffs stay low and export limits ease, including China's rare-earth controls. Beijing had not confirmed when reports came out. This pulls against Wednesday's rare-earth rally, which priced the opposite risk.</li>
+    <li><b>Chip export bill: still unsigned.</b> Trump told CNBC it "could drive these stocks down very substantially" (23 Dec). Mizuho expects export rules to lead the chip headlines for about a month. No deadline found.</li>
+    <li><b>Hot core inflation, firm jobs.</b> November core PCE 3.4% a year, the highest in about three years (forecast 3.3%). Jobless claims 181k (forecast ~190k). Q3 GDP stayed at 4.3%. The 10-year yield is just above 5%; CME puts the odds of a January rate <em>rise</em> at ~83% (Yahoo, 23 Dec).</li>
+    <li><b>Grades:</b> AMD moves up to <b>A</b> (leader at its 50-day, PEG ~0.23). Arista drops from C to <b>B</b> after a −1.9% two days. Amazon is B. Today's US session closes early (13:00 ET); markets shut Friday.</li>
+  </ul>
+
+  <div class="sec entry"><span class="dot"></span><h2>Entry Watchlist</h2><span class="sub">momentum gates + fundamental triggers</span></div>
+  <div class="grades">
+    <div class="grade-row"><span class="badge A">A</span><span class="gl"><span class="lab">Leader at a pullback/base — AMD, at its 50-day (PEG ~0.23)</span> &nbsp; <span class="tk">AMD</span></span></div>
+    <div class="grade-row"><span class="badge B">B</span><span class="gl"><span class="lab">Leader, extended — Arista (PEG ~0.99), Amazon (PEG ~1.81)</span> &nbsp; <span class="tk">ANET&nbsp; AMZN</span></span></div>
+    <div class="grade-row"><span class="badge R">R</span><span class="gl"><span class="lab">Re-rating — 2% under its 52-week high, forward EPS +13.5% in 63 days, earnings-led</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge V">V</span><span class="gl"><span class="lab">BTC — cheap (MVRV 0.95), not yet above its 200-day (~$68.6k)</span> &nbsp; <span class="tk">BTC</span></span></div>
+  </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>Market backdrop</h2><span class="sub">Tuesday 22 and Wednesday 23 December</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Tape · What happened</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">The tape</p><p class="b">Wed 23 Dec: S&P 500 7,378 (+0.82%), Nasdaq 25,029 (+1.14%), Dow 50,106 (+0.65%, its first close above 50,000), chip index +1.75% (Nasdaq.com, CNBC). Nvidia +4.4% to $140.81, Broadcom +2.75% (Erste upgrade to Buy), AMD +2.5%. The New York Times reported SpaceX may buy ~$250bn of Nvidia chips in 2027 (via Nasdaq.com). The S&P is 5.6% under its high; our universe sits ~61% under its own 60-day highs on average.</p></div>
+      <div class="field"><p class="h">Where the damage stayed</p><p class="b">Most two-day losses date to Tuesday's export-bill fall; Wednesday's bounce did not reach them. Optical (Coherent closed Tue at $248.63, −12.6%, then $261.73 Wed), AI-hosting (24/7 Wall St links the fall to the bill's limits on GPU rental), chip tools (analysts rank Lam most exposed to China, then KLA, then Applied), and power gear (Vertiv, Fluence; no company trigger found). Yahoo notes the bill does not cover Coherent's lasers or transceivers.</p></div>
+      <div class="field"><p class="h">Rare earths</p><p class="b">Reuters (via Investing.com, 23 Dec) reported China is weighing broad rare-earth export curbs, possibly a full ban, also covering foreign chip tools that contain Chinese rare earths. MP, USA Rare Earth and Energy Fuels jumped (figures by day conflict between sources). Hours later the truce extension said China's rare-earth controls will <em>ease</em>. The two reports point in opposite directions; neither is confirmed by Beijing.</p></div>
+      <div class="field"><p class="h">Rates and data</p><p class="b">Core PCE +0.2% for the month, 3.4% for the year; headline 3.8%. Claims 181k; new home sales 562k vs ~650k expected. Regime gate <em>neutral</em> (high-yield spreads 3.58%, 0.09 pt wider over 50 days; VIX 15.7). Growth/inflation reading stays <em>unclear</em>.</p></div>
+      <div class="field"><p class="h">Earnings and events</p><p class="b">No universe earnings this week. Q3 GDP third estimate unchanged at 4.3%, as forecast.</p></div>
+      <div class="field"><p class="h">What the smart money is saying (from the wiki)</p><p class="b">No new followed-source view since yesterday's brief. Visser's "washout" call (19 Dec) stands; his own test is KRE breaking down again. KRE closed at $61.01, +0.5% and above Monday's low — not yet a pass or a fail. Wednesday's bounce fits his "pain trade up" only weakly: it recovered a third of one day.</p></div>
+    </div>
+  <div class="sec lead"><span class="dot"></span><h2>Leading</h2><span class="sub">strong and healthy</span></div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">MP · MP Materials</span><span class="px">$40.83</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+14.0%</span><span class="tag">Basing → Leading</span><span class="tag">China curbs vs truce</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">+14.0% over two sessions; momentum +43 to 59, heat +20 to 32 (heat: 0 = far below its highs and 50-day, historically damaged; 100 = a strong run near its highs, historically no extra pullback risk). Now above its 21-day (~$36.49) and 50-day (~$37.50). The trigger was the Reuters report of possible Chinese rare-earth curbs (23 Dec) — the exact risk this page's thesis is built on (critical-minerals wiki).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">The truce extension announced hours later says rare-earth controls will ease (AP, 23 Dec). A headline-driven jump can reverse on the next headline. Still 20% under its 200-day and 44% under its 52-week high, with lower lows on the longer view.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~145; next-year growth +680% from a very small base, so the forward PEG (~0.21) is not meaningful. Forward PEG = price/earnings divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite. Cycle-sensitive group; F2 (memory pricing) intact.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The wiki case is a Western-supply premium with a DoD price floor ($110/kg NdPr). The price is far below the ~$54–70 range of mid-2026, so the market is not paying that premium in full now.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$36.49, 50-day ~$37.50, 200-day ~$50.73 (24% up). Normal daily swing ≈ $2.82 (6.9%). Closed two-thirds up its range.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D (below the 200-day). The status flip is real in the model, but it rests on one headline that the truce partly contradicts. Favours waiting to see if it holds above the 50-day (~$37.50, about one normal day down) after the truce news is priced.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A rare-earth fear trade that met a rare-earth peace deal the same evening.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">COHR · Coherent</span><span class="px">$261.73</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">−8.0%</span><span class="tag">+5.3% Wed</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Still Leading (momentum 76). After Tuesday's −12.6% to $248.63 (24/7 Wall St), it rose ~5.3% Wednesday and closed at the top of its range. Yahoo notes the export bill does not cover its lasers or transceivers.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news; it fell with the group on the bill. Heat −17 to 33. Still 13% under its 200-day.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~16.6, next-year growth ~52%, PEG ~0.32 — cheap for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The wiki records it as capacity-bound on AI optics (Aug 2026). The price is far under its ~$427 high, so the 2027 optics build-out is not priced in full.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$252.6, 50-day ~$231.8, 200-day ~$296.7 (13% up). Normal daily swing ≈ $23.39 (8.9%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D; on the value list as 'price not confirmed'. The confirm line is a close over ~$297, about 1.5 normal days up. Same read as the 12 Dec brief.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Cheap and bouncing, but the trend is not fixed until ~$297.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">AMD · AMD</span><span class="px">$487.62</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry A</span><span class="tag">−3.4%</span><span class="tag">cheap-ish leader</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Grade moves B → A: still a leader on both momentum gates, now at its 50-day (~$487). +2.5% Wednesday after a ~7% Tuesday fall (reports).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Heat 16. Swinging 1.3× more than usual. No company news in the window; it trades with the bill headlines.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~27.7, next-year growth ~118%, PEG ~0.23 — cheap for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">No change since the 22 Dec brief.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$487 (at the price), 21-day ~$466, 200-day ~$457 (6% down). Normal daily swing ≈ $35 (7.2%) — the 200-day is less than one normal day away.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry grade A, on the 'strong and still cheap-ish' list. The grade has flipped often this month. The 200-day ~$457 is the line that keeps it a leader; one bad day reaches it.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The cheapest leader in the book, sitting on its averages.</p></div>
+    </div>
+  <div class="sec base"><span class="dot"></span><h2>Oversold / Basing</h2><span class="sub">weak or turning</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">LITE · Lumentum</span><span class="px">$632.87</span></div>
+      <div class="tags"><span class="tag s-base">Neutral</span><span class="tag">Entry D</span><span class="tag">−8.1%</span><span class="tag">Leading → Neutral</span><span class="tag">cold</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">RSI 52, not washed out. On the value list. Marvell takeover talks (Bloomberg, 28 Oct) are still unconfirmed and unresolved.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Momentum −21 to 45, heat 14 — cold (cold names historically fell further). No company news; it fell with optical on the bill (reports date the fall to Tuesday).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~16, next-year growth ~60%, PEG ~0.27 — cheap for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The wiki ranks it first in optics for its laser supply and LTAs to 2030. The price, 44% under its high, does not assume that.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$615 (just under), 50-day ~$659 (4% up), 200-day ~$810 (28% up). Normal daily swing ≈ $51 (8.1%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, price not confirmed. The 21-day is less than half a normal day down; a close under it would add to the damage. No case for the trend until it is back over the 50-day.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Good business, bad tape; the bill hit it without touching its products.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">MU · Micron</span><span class="px">$771.03</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−3.6%</span><span class="tag">Neutral → Basing</span><span class="tag">wiki falsifier</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">The 17 Dec print was a beat and raise: FQ2 guide $68.0bn, 87% gross margin, >80% of FY27 volume contracted (wiki). F2 (memory pricing) intact.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Momentum −27 to 27, heat 14 — cold. Now under its 200-day. The wiki named "a close back under the 200-day that holds" as a falsifier of the post-print read; this is that test. The guide also flagged weaker NAND and phone demand (Proactive, 18 Dec).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~3.8, next-year growth ~14%, PEG ~0.26 — cheap only if the structural-demand view holds; F2 still intact. A P/E this low also fits near-peak earnings.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The next hard data point is the 1 Jan HBM price reset (call, secondary source).</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$759, 50-day ~$779 (1% up), 200-day ~$808 (5% up). Normal daily swing ≈ $58.68 (7.6%), 1.2× its usual size — the 200-day is under one normal day away.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D. The 19 Dec read was "the 200-day is still the referee": today it is on the wrong side, but by less than one normal day. Favours waiting for a close back over ~$808 before reading the print as accepted.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The beat-and-raise has not won the tape yet.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">ARM · Arm Holdings</span><span class="px">$187.13</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−5.1%</span><span class="tag">Neutral → Basing</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Closed in the top fifth of Wednesday's range, still above its 21-day (~$176).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">≈−5% Tuesday on the bill (TIKR); no company news. Lower lows; 57% under its 52-week high.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~61, next-year growth ~37%, PEG ~1.65 — fairly priced for its growth, the dearest name featured today.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The wiki's case is data-centre royalties; its own read is that the multiple, not the business, is the risk.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$176, 50-day ~$190 (2% up), 200-day ~$239 (28% up). Normal daily swing ≈ $13.65 (7.3%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, not on the value list (PEG over 1.5). A close back over the 50-day is a small step; the 200-day is four normal days away. Little edge here now.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">No value cushion and no trend; the weakest set-up of the chip names.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">GEV · GE Vernova</span><span class="px">$799.20</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−2.8%</span><span class="tag">Neutral → Basing</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Fell less than most power names over the two days. On the value list.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Momentum −16 to 32; lower lows. No news found for 22–23 Dec. The last specific item: Nscale paused an Anthropic data-centre campus in West Virginia (10 Dec, TIKR).</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~31, next-year growth ~71%, PEG ~0.44 — cheap for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The wiki's power page says the binding limit is wires and grid hook-ups, while turbine supply is tight. That favours GE's order book; the price, 32% under its high, does not assume it.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$773, 50-day ~$810 (1% up), 200-day ~$944 (18% up). Normal daily swing ≈ $42.17 (5.3%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, price not confirmed. Watch for a close back above the 200-day (~$944); until then a cheap name in a falling trend.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">Cheap for its growth, still waiting for the price to agree.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">IREN · IREN</span><span class="px">$12.34</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−8.6%</span><span class="tag">cold</span><span class="tag">neocloud</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">On the value list. Texas grid approvals for IREN, Cleanspark and Cipher (StockTwits, date unverified).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">≈−10% Tuesday; 24/7 Wall St links the neocloud fall to the bill's limits on GPU rental. Heat 6, cold, lower lows, closed in the lower third of Wednesday's range. 82% under its 52-week high.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~28, next-year growth ~113%, PEG ~0.25 — cheap for its growth on estimates that depend on financing.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">The open question for all neoclouds is who pays for the build; Anthropic's TeraWulf bond backstop (22 Dec) shows one answer. Not yet tested for IREN.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$14.32 (16% up), 50-day ~$19.12, 200-day ~$38.77. Normal daily swing ≈ $1.73 (14.0%), swinging 1.4× more than usual.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, no base yet (lower lows). A close back over the 21-day would be the first sign; until then the cheap PEG is not a timing signal.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The bill's GPU-rental clause hits this group hardest.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>Entry watchlist notes</h2><span class="sub">grades from Wednesday's close — a timing lens, not a verdict</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Grades · What moved</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Leaders</p><p class="b"><b>A</b> AMD (up from B), <b>B</b> Arista (down from C) and Amazon (down from A). Entegris drops out (−6.8%, now D). No C names.</p></div>
+      <div class="field"><p class="h">Strong and still cheap-ish</p><p class="b">AMD (A, PEG ~0.23) and Arista (B, PEG ~0.99). No pricey leaders.</p></div>
+      <div class="field"><p class="h">Re-rating (row R)</p><p class="b">Arista: forward EPS +13.5% in 63 days, forward P/E +8.2% — earnings-led. Thresholds are judgement, not backtested.</p></div>
+      <div class="field"><p class="h">Cheap for its growth, and the price agrees</p><p class="b">Broadcom (D, PEG ~0.23; above its 200-day ~$368) and Entegris (D, PEG ~0.88, cycle-sensitive).</p></div>
+      <div class="field"><p class="h">Cheap for its growth, price not confirmed</p><p class="b">34 names in all; featured today: Lumentum, Coherent, GE Vernova, IREN (no base, cold). MP, Energy Fuels and AAOI are on the list on PEG but growth is from a tiny base — not cheap on that screen.</p></div>
+      <div class="field"><p class="h">Caveat</p><p class="b">Grades run on the exported trend fields (200-day, 50/200 cross, 12-month return, 21-day zone). They say nothing about valuation on their own.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>What changed today</h2><span class="sub">Wed close vs Mon close (snapshot 23 Dec 10:35 UTC)</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Changes · Signal changes</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Status flips</p><p class="b">Up: MP Basing→Leading; NEE and Hyperliquid Basing→Neutral. Down: Lumentum and Siemens Energy Leading→Neutral; Arm, Micron, GE Vernova Neutral→Basing; Travelers Basing→Lagging. Now 16 Leading, 1 Overheated, 6 Neutral, 44 Basing, 1 Lagging.</p></div>
+      <div class="field"><p class="h">Biggest moves</p><p class="b">Up: MP +14.0%, Energy Fuels +12.5%, USA Rare Earth +7.3%, Bittensor +4.6%, Uniswap +4.1%. Down: Cipher −9.5%, IREN −8.6%, Fluence −8.2%, Lumentum −8.1%, AAOI and Coherent −8.0%, Astera −7.2%, Wolfspeed −7.2%, Vertiv −6.9%, Entegris −6.8%.</p></div>
+      <div class="field"><p class="h">Quiet today</p><p class="b">NVDA, TSLA, GOOGL, AMZN, TSM, ASML, LRCX, AMAT, KLAC, AVGO, MRVL, QCOM, INTC, ALAB, SNDK, WDC, STX, USAR, UUUU, CC, SOLS, WOLF, GLW, ENTG, STLD, Q, VRT, ANET, DELL, AAOI, ENR.DE, ETN, POWL, FLNC, BTC, SOL, MARA, CRCL, HOOD, ZEC, NEAR, UNI, AR, HYPE, TAO, CRWV, NBIS, CIFR, CLSK, ENPH, FSLR, NXT, BE, EOSE, NEE, CEG, TRV, ALL, CB, KRE</p></div>
+    </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>What the Smart Money Is Saying</h2></div>
+  <blockquote class="quote">“[The bill] could drive these stocks down very substantially.”<span class="src">— President Trump on the chip export bill, 23 Dec (CNBC)</span></blockquote>
+
+  <div class="sec plain"><span class="dot"></span><h2>Catalyst Calendar</h2><span class="sub">next ~2 weeks</span></div>
+  <div class="cal">
+    <div class="row"><span class="d">Thu 24 Dec</span><span>US early close 13:00 ET; Xetra shut 24–25 Dec (CNBC).</span></div>
+    <div class="row"><span class="d">Fri 25 Dec</span><span>US markets closed.</span></div>
+    <div class="row key"><span class="d">Any day</span><span><b>Chip export bill</b>: signature, veto or pocket veto — no date found. Beijing's reply to the truce extension.</span></div>
+    <div class="row key"><span class="d">Wed 30 Dec</span><span><b>FOMC minutes</b> (8–9 Dec meeting), 14:00 ET — look for rate-rise language.</span></div>
+    <div class="row"><span class="d">1 Jan</span><span>Annual HBM price reset (Micron call, secondary source). Monthly falsifier check due.</span></div>
+    <div class="row"><span class="d">Mon 4 Jan</span><span>Siemens Energy buyback (up to €1bn) starts (unverified).</span></div>
+    <div class="row"><span class="d">5–9 Jan</span><span>CES 2027, Las Vegas (main show 6–9 Jan); Jensen Huang as a featured guest, time not confirmed (The Information via PCGuide).</span></div>
+    <div class="row"><span class="d">Fri 8 Jan</span><span>December jobs report, 08:30 ET (secondary sources, unverified).</span></div>
+    <div class="row"><span class="d">by 11 Jan</span><span>Virginia SCC decision on NextEra–Dominion.</span></div>
+    <div class="row"><span class="d">Wed 13 Jan</span><span>December CPI.</span></div>
+    <div class="row key"><span class="d">27 Jan</span><span>FOMC decision — ~83% odds of a 0.25-pt rise (CME FedWatch via Yahoo, 23 Dec).</span></div>
+  </div>
+
+  <footer class="foot"><b>How to read this:</b> Neutral, balanced read — bull and bear side by side. The <b>Setup</b> lines are opinions on risk/reward and timing to weigh for yourself, not directives; the call is yours.<br><br><b>Score key:</b> <b>Heat</b> 0 = far below its highs and its 50-day (damaged; such names historically fell further), 100 = a strong run near its highs (historically no extra pullback risk). <b>Momentum</b> = strength of the recent up-move. <b>Status</b>: Leading = strong and healthy; Overheated = strong and stretched (not a pullback signal); Basing = weak, not yet a bottom; Neutral = no clear signal. <b>ATR</b> = the name's normal daily swing. <b>Forward PEG</b> = forward P/E divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite.<br><br><b>Sources:</b> Signal-Model signal file (US stocks: Wed 23 Dec close; crypto ~06:00 UTC 24 Dec; published 06:06 UTC), FRED, Investing wiki (critical-minerals, lumentum-lite, coherent-cohr, memory-chips, arm-arm, power-grid-electrification, ai-trade-rotation), Nasdaq.com, CNBC, Yahoo Finance, AP (via ABC, PBS, US News), Reuters (via Investing.com), 24/7 Wall St, TIKR, Kalkine, Proactive, Motley Fool, TradingKey, MarketBeat, StockTwits, PCGuide, Wccftech. Unverified or conflicting: per-day split of the rare-earth jump (sources disagree on Tue vs Wed); CNBC's detail that the truce keeps chip-export rules loose; Texas grid-approval dates; Siemens Energy buyback date; jobs-report date; Nvidia CES time; Beijing confirmation of the truce.<div class="nfa">Not financial advice — this surfaces signals to inform your own decisions.</div></footer>
+</div>
+</body>
+</html>
