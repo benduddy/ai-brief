@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas pause: no new session, but the half-day recap and a signing pledge — 26 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EC; --ink:#27241D; --muted:#6E6A5E; --faint:#928C7C;
+    --hair:#E4DDCD; --hair-strong:#D8CFB9;
+    --clay:#C9663F; --clay-soft:#E8C4AE; --clay-wash:#F3E5DA;
+    --leading:#5F7355; --leading-wash:#E7ECDF;
+    --hot:#B8862F; --hot-wash:#F1E7CF;
+    --basing:#8A8475; --basing-wash:#EAE5D7;
+    --serif:"Newsreader", Georgia, "Times New Roman", serif;
+    --sans:"Inter", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+  body{font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:700px;margin:0 auto;padding:56px 28px 72px}
+  .kicker,.sec h2,.sec .sub,.tag,.badge,.meta,.cal .d,.foot{font-family:var(--sans)}
+
+  .mast{display:flex;align-items:flex-start;gap:16px;margin-bottom:8px}
+  .spark{flex:0 0 auto;margin-top:8px}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin:0 0 6px}
+  h1.title{font-family:var(--serif);font-weight:500;font-size:42px;line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+  .meta{font-size:13px;color:var(--muted);margin:0}
+  .meta b{color:var(--ink);font-weight:600}
+  .rule{height:2px;background:var(--clay);border:0;margin:22px 0 0;width:64px;border-radius:2px}
+
+  .lede{font-size:22px;line-height:1.5;margin:30px 0 8px;font-weight:400}
+  .lede em{font-style:italic}
+  .tldr{margin:14px 0 0;padding:0;list-style:none}
+  .tldr li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid var(--hair)}
+  .tldr li:last-child{border-bottom:0}
+  .tldr li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+  .tldr b{font-weight:600}
+
+  .sec{display:flex;align-items:center;gap:10px;margin:72px 0 24px}
+  .sec .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .sec h2{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;color:var(--ink)}
+  .sec .sub{font-size:12.5px;color:var(--faint);margin-left:auto;font-weight:500}
+  .sec.hot .dot{background:var(--hot)} .sec.lead .dot{background:var(--leading)}
+  .sec.base .dot{background:var(--basing)} .sec.entry .dot{background:var(--clay)}
+  .sec.plain .dot{background:var(--ink)}
+
+  .grades{display:flex;flex-direction:column;gap:15px;margin:0}
+  .grade-row{display:flex;gap:13px;align-items:baseline}
+  .badge{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:15px;color:#fff;margin-top:2px}
+  .badge.A{background:var(--clay)} .badge.B{background:var(--clay-soft);color:#7a3d22}
+  .badge.C{background:var(--hot-wash);color:#7a5c14;border:1px solid #d8bd7e}
+  .badge.R{background:var(--leading)} .badge.V{background:var(--basing)}
+  .gl{font-size:16px}
+  .gl .lab{font-weight:600;color:var(--ink)} .gl .tk{font-weight:600;color:var(--clay)} .gl .muted{color:var(--muted)}
+
+  .name{padding:40px 0 8px;border-top:1px solid var(--hair)}
+  .name:first-of-type{border-top:0;padding-top:8px}
+  .name .ch{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
+  .name .sdot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;align-self:center}
+  .name.hot .sdot{background:var(--hot)} .name.lead .sdot{background:var(--leading)} .name.base .sdot{background:var(--basing)}
+  .name .nm{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em}
+  .name .px{margin-left:auto;font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .name .tags{display:flex;gap:6px;margin:14px 0 26px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--clay-wash);color:#8a4a2c}
+  .tag.s-hot{background:var(--hot-wash);color:#7a5c14}
+  .tag.s-lead{background:var(--leading-wash);color:#445239}
+  .tag.s-base{background:var(--basing-wash);color:#5d584b}
+
+  .field{margin:0 0 24px}
+  .field .h{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:0;color:var(--ink);margin:0 0 6px}
+  .field .b{font-size:16.5px;line-height:1.6;color:var(--ink);margin:0}
+  .field.read{margin-top:28px}
+  .field.read .h{color:var(--clay)}
+  .field.read .b{font-style:italic;font-size:18px;line-height:1.55}
+
+  .quote{border-left:3px solid var(--clay);background:var(--clay-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:0;font-size:18px;line-height:1.5}
+  .quote .src{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:10px;font-style:normal;line-height:1.5}
+
+  .cal{margin:0}
+  .cal .row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;font-size:16px;border-top:1px solid var(--hair)}
+  .cal .row:first-child{border-top:0}
+  .cal .d{font-weight:600;color:var(--clay);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+
+  .foot{margin-top:50px;padding-top:18px;border-top:1px solid var(--hair-strong);font-size:12.5px;color:var(--faint);line-height:1.6}
+  .foot a{color:var(--clay);text-decoration:none}
+  .foot .nfa{font-style:italic;margin-top:10px;font-family:var(--serif)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <svg class="spark" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g fill="#C9663F"><rect x="11" y="1" width="2" height="22" rx="1"/><rect x="1" y="11" width="22" height="2" rx="1"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(45 12 12)"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(-45 12 12)"/></g></svg>
+    <div>
+      <p class="kicker">AI-Trade · Daily Brief · Macro: neutral</p>
+      <h1 class="title">Christmas pause: no new session, but the half-day recap and a signing pledge</h1>
+      <p class="meta"><b>26 December 2026</b> · 68 names · benchmark <b>QQQ</b> · data US stocks: Thu 24 Dec half-day close (Fri 25 Dec closed) · crypto 10:51 UTC 25 Dec · published 10:55 UTC 25 Dec</p>
+    </div>
+  </header>
+  <hr class="rule">
+
+  <p class="lede">A partial day. US markets were shut on Friday for Christmas, so every price below is Thursday's half-day close, and yesterday's brief already covered it. Two things are new. A recap of Thursday's session is now out: the S&P 500 rose 0.7% to its best close in six weeks while chip makers slipped. And Trump said on Thursday that he will sign the chip export bill. No company news turned up for 24–26 December. The next US session is Monday 28 December.</p>
+  <ul class="tldr">
+    <li><b>Partial-day note:</b> the freshness script said “partial”. Prices match yesterday's brief exactly (no new US session; our crypto snapshot is also unchanged). This brief leads on what is new and refers back to the <a href="2026-12-25-brief.html">25-Dec brief</a> for every name.</li>
+    <li><b>Thursday's half-day, now with a recap:</b> S&P 500 +0.71% to 7,431, Nasdaq +0.63%, Dow +0.86%, Russell 2000 +0.47% (InvestingLive, 24 Dec). The S&P rose 1.8% on the week and sits ~5% under its 6-Oct record. Big platforms led (Microsoft +1.4%, Alphabet +1.2%, Meta +1.0%); chip and data-centre suppliers lagged (Marvell −3.0%, Teradyne −2.9%, Bloom −2.7%). That matches the split our feed showed.</li>
+    <li><b>Chip export bill:</b> Trump told NBC on Thursday, “I'm going to sign it… I'm not going to do a veto” (Newsweek; Axios, 24 Dec). Not signed as of the latest coverage. CNBC puts the deadline at about 1 Jan. Earlier in the week he told the WSJ the bill could hurt chip stocks. China's commerce ministry has said it will take “necessary measures” (earlier December reports; nothing new found).</li>
+    <li><b>Bitcoin:</b> ~$50.5k in our 25-Dec snapshot, up from ~$48.2k on the morning of 24 Dec (Fortune). About $9–12bn of options expired on 25 Dec; no settlement report found. Still under its 200-day (~$68.4k).</li>
+    <li><b>Grades unchanged:</b> A AMD and Amazon; B Arista; C Entegris. Arista is still the only Overheated name, at its 52-week high.</li>
+  </ul>
+
+  <div class="sec entry"><span class="dot"></span><h2>Entry Watchlist</h2><span class="sub">momentum gates + fundamental triggers</span></div>
+  <div class="grades">
+    <div class="grade-row"><span class="badge A">A</span><span class="gl"><span class="lab">Leader at a pullback/base — AMD (PEG ~0.23), Amazon (PEG ~1.81)</span> &nbsp; <span class="tk">AMD&nbsp; AMZN</span></span></div>
+    <div class="grade-row"><span class="badge B">B</span><span class="gl"><span class="lab">Leader, extended — Arista (PEG ~1.0)</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge C">C</span><span class="gl"><span class="lab">Strong run / short pause — Entegris, under its 21-day (PEG ~0.87, cycle-sensitive)</span> &nbsp; <span class="tk">ENTG</span></span></div>
+    <div class="grade-row"><span class="badge R">R</span><span class="gl"><span class="lab">Re-rating — at its 52-week high; forward EPS +16.3% in 60 days, forward P/E +13.8% (earnings-led)</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge V">V</span><span class="gl"><span class="lab">BTC — cheap (MVRV 1.00), not yet above its 200-day (~$68.4k)</span> &nbsp; <span class="tk">BTC</span></span></div>
+  </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>Market backdrop</h2><span class="sub">Thursday 24 – Saturday 26 December (US closed Friday)</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Tape · What happened</span></div>
+      <div class="tags"><span class="tag s-base">Neutral</span></div>
+      <div class="field"><p class="h">The tape</p><p class="b">Yesterday's brief found no recap of Thursday's session; one is now out. In the three-and-a-half-hour session the S&P 500 rose 0.71% to 7,431.10 (Kalkine: its best close in six weeks), the Nasdaq 0.63% and the Dow 0.86% (InvestingLive, 24 Dec). Reuters' week-ahead puts the S&P on pace for about +8% in 2026; it says the late-year slide came from worry about AI spending and that tech led the rebound. No index-futures or Asia notes for 26 Dec found; many European markets are shut for Boxing Day.</p></div>
+      <div class="field"><p class="h">Chips vs platforms</p><p class="b">The recap confirms the split in our data. Chip, optics and tool names fell: Marvell −3.0%, Teradyne −2.9%, Ciena −2.5%, Corning −1.8%, Applied Materials and Coherent −1.5%. The large platforms rose: Microsoft +1.4%, Alphabet +1.2%, Meta +1.0%. Nvidia was +0.4% (our feed: +0.7%) and Broadcom −0.3%. No SOX close found. On a thin holiday session, read this as a tilt, not a trend.</p></div>
+      <div class="field"><p class="h">Chip export bill</p><p class="b">The Export Controls Modernization Act (S. 6088) passed the Senate by unanimous consent and the House 331–0. On 24 Dec Trump said he will sign and will not veto (Newsweek, Axios). It sets two tiers of chips, adds 15-day notice to Congress before some licences, chip tracking and location checks, and higher fines (Sidley). The likely effect is more friction on sales abroad for Nvidia and AMD, not an outright ban. China has threatened countermeasures (earlier reports).</p></div>
+      <div class="field"><p class="h">Macro regime</p><p class="b"><b>Neutral</b>, unchanged, and the growth/inflation quadrant is still unclear. High-yield spreads 3.55% (FRED), a touch wider over 50 days; VIX ~14.8; the dollar ~5% above its 200-day. No new call.</p></div>
+      <div class="field"><p class="h">Data-centre financing</p><p class="b">One item outside our list: New Era Energy & Digital signed a 180 MW West Texas AI data-centre lease, reported at ~$5.2bn over 15 years, with rent due even if the servers sit idle (TechTimes, 24 Dec). A small sign that long, fixed-rent leases for AI power are still being signed.</p></div>
+      <div class="field"><p class="h">What the smart money is saying (from the wiki)</p><p class="b">No new followed-source material since the last brief, so nothing to repeat. See the 25-Dec brief for the standing views.</p></div>
+      <div class="field"><p class="h">Earnings and events</p><p class="b">No prints in the window. Q4 earnings season starts mid-January (Reuters). Next hard dates: chip-bill deadline ~1 Jan and FOMC minutes on Wed 30 Dec.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>What changed today</h2><span class="sub">nothing in our data</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Changes · Since the 25-Dec brief</span></div>
+      <div class="tags"><span class="tag s-base">Neutral</span></div>
+      <div class="field"><p class="h">Moves and flips</p><p class="b">None. The status flips (Eos, Dell and Energy Fuels to Leading; CoreWeave and Seagate to Leading; AMD to Neutral; Chubb to Lagging) are Thursday's and were covered yesterday.</p></div>
+      <div class="field"><p class="h">Levels to watch on Monday</p><p class="b">Dell is still $1.45 under its 200-day (~$371.16), about 6% of a normal day's swing (≈ $25) — a close above it would be the price confirmation for its cheap valuation (PEG ~0.62). Arista at its high ($234.54). Bitcoin's 200-day ~$68.4k is far off (~36% above).</p></div>
+      <div class="field"><p class="h">Quiet today</p><p class="b">All names. No company news found for 24–26 Dec on NVDA, AMD, AVGO, MU, TSM, ANET, AMZN, GOOGL, MSFT, META, ORCL, DELL, CRWV, IREN, CIFR, CLSK, EOSE, UUUU, MP, USAR, STX, AAOI, BE, ENTG or ZEC.</p></div>
+    </div>
+
+
+
+  <div class="sec plain"><span class="dot"></span><h2>Catalyst Calendar</h2><span class="sub">next ~2 weeks</span></div>
+  <div class="cal">
+    <div class="row"><span class="d">Mon 28 Dec</span><span>First US session since the half-day.</span></div>
+    <div class="row key"><span class="d">Wed 30 Dec</span><span><b>FOMC minutes</b> (8–9 Dec meeting, when the Fed raised rates), 14:00 ET (standard time; unverified) — look for further-rise language.</span></div>
+    <div class="row"><span class="d">Thu 31 Dec</span><span>Weekly jobless claims (unverified date). Many European markets close early.</span></div>
+    <div class="row key"><span class="d">~1 Jan</span><span><b>Chip export bill</b> deadline to sign (CNBC). Trump says he will sign.</span></div>
+    <div class="row"><span class="d">Fri 1 Jan</span><span>US markets closed. Monthly falsifier check due.</span></div>
+    <div class="row"><span class="d">4–5 Jan</span><span>CES media days. AMD press event Tue 5 Jan 10:00 (unverified).</span></div>
+    <div class="row"><span class="d">6–9 Jan</span><span>CES 2027, Las Vegas. Nvidia showcase, no confirmed Jensen Huang keynote.</span></div>
+    <div class="row"><span class="d">Fri 8 Jan</span><span>December jobs report, 08:30 ET (BLS).</span></div>
+    <div class="row"><span class="d">Wed 13 Jan</span><span>December CPI (BLS).</span></div>
+    <div class="row key"><span class="d">26–27 Jan</span><span>FOMC decision — a rise is priced.</span></div>
+  </div>
+
+  <footer class="foot"><b>How to read this:</b> Neutral, balanced read — bull and bear side by side. The <b>Setup</b> lines are opinions on risk/reward and timing to weigh for yourself, not directives; the call is yours.<br><br><b>Score key:</b> <b>Heat</b> 0 = far below its highs and its 50-day (damaged; such names historically fell further), 100 = a strong run near its highs (historically no extra pullback risk). <b>Momentum</b> = strength of the recent up-move. <b>Status</b>: Leading = strong and healthy; Overheated = strong and stretched (not a pullback signal); Basing = weak, not yet a bottom; Neutral = no clear signal. <b>ATR</b> = the name's normal daily swing. <b>Forward PEG</b> = forward P/E divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite.<br><br><b>Sources:</b> Signal-Model signal file (US stocks: Thu 24 Dec half-day close; crypto 10:51 UTC 25 Dec), FRED, InvestingLive, Kalkine, Reuters (via Devdiscourse), Fortune, BBN Times, AltcoinBuzz, Newsweek, Axios, CNBC, Sidley, TechTimes, TradingEconomics, BLS, Federal Reserve, CTA, Nvidia events page. Unverified: FOMC-minutes time; jobless-claims date; AMD CES event; Bitcoin options settlement (not found). An undated, unsupported headline about Nvidia's CEO was ignored.<div class="nfa">Not financial advice — this surfaces signals to inform your own decisions.</div></footer>
+</div>
+</body>
+</html>
