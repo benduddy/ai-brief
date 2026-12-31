@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A third down day for stocks; bitcoin and the privacy coins rally after the close — 31 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EC; --ink:#27241D; --muted:#6E6A5E; --faint:#928C7C;
+    --hair:#E4DDCD; --hair-strong:#D8CFB9;
+    --clay:#C9663F; --clay-soft:#E8C4AE; --clay-wash:#F3E5DA;
+    --leading:#5F7355; --leading-wash:#E7ECDF;
+    --hot:#B8862F; --hot-wash:#F1E7CF;
+    --basing:#8A8475; --basing-wash:#EAE5D7;
+    --serif:"Newsreader", Georgia, "Times New Roman", serif;
+    --sans:"Inter", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+  body{font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:700px;margin:0 auto;padding:56px 28px 72px}
+  .kicker,.sec h2,.sec .sub,.tag,.badge,.meta,.cal .d,.foot{font-family:var(--sans)}
+
+  .mast{display:flex;align-items:flex-start;gap:16px;margin-bottom:8px}
+  .spark{flex:0 0 auto;margin-top:8px}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin:0 0 6px}
+  h1.title{font-family:var(--serif);font-weight:500;font-size:42px;line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+  .meta{font-size:13px;color:var(--muted);margin:0}
+  .meta b{color:var(--ink);font-weight:600}
+  .rule{height:2px;background:var(--clay);border:0;margin:22px 0 0;width:64px;border-radius:2px}
+
+  .lede{font-size:22px;line-height:1.5;margin:30px 0 8px;font-weight:400}
+  .lede em{font-style:italic}
+  .tldr{margin:14px 0 0;padding:0;list-style:none}
+  .tldr li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid var(--hair)}
+  .tldr li:last-child{border-bottom:0}
+  .tldr li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+  .tldr b{font-weight:600}
+
+  .sec{display:flex;align-items:center;gap:10px;margin:72px 0 24px}
+  .sec .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .sec h2{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;color:var(--ink)}
+  .sec .sub{font-size:12.5px;color:var(--faint);margin-left:auto;font-weight:500}
+  .sec.hot .dot{background:var(--hot)} .sec.lead .dot{background:var(--leading)}
+  .sec.base .dot{background:var(--basing)} .sec.entry .dot{background:var(--clay)}
+  .sec.plain .dot{background:var(--ink)}
+
+  .grades{display:flex;flex-direction:column;gap:15px;margin:0}
+  .grade-row{display:flex;gap:13px;align-items:baseline}
+  .badge{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:15px;color:#fff;margin-top:2px}
+  .badge.A{background:var(--clay)} .badge.B{background:var(--clay-soft);color:#7a3d22}
+  .badge.C{background:var(--hot-wash);color:#7a5c14;border:1px solid #d8bd7e}
+  .badge.R{background:var(--leading)} .badge.V{background:var(--basing)}
+  .gl{font-size:16px}
+  .gl .lab{font-weight:600;color:var(--ink)} .gl .tk{font-weight:600;color:var(--clay)} .gl .muted{color:var(--muted)}
+
+  .name{padding:40px 0 8px;border-top:1px solid var(--hair)}
+  .name:first-of-type{border-top:0;padding-top:8px}
+  .name .ch{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
+  .name .sdot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;align-self:center}
+  .name.hot .sdot{background:var(--hot)} .name.lead .sdot{background:var(--leading)} .name.base .sdot{background:var(--basing)}
+  .name .nm{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.01em}
+  .name .px{margin-left:auto;font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .name .tags{display:flex;gap:6px;margin:14px 0 26px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--clay-wash);color:#8a4a2c}
+  .tag.s-hot{background:var(--hot-wash);color:#7a5c14}
+  .tag.s-lead{background:var(--leading-wash);color:#445239}
+  .tag.s-base{background:var(--basing-wash);color:#5d584b}
+
+  .field{margin:0 0 24px}
+  .field .h{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:0;color:var(--ink);margin:0 0 6px}
+  .field .b{font-size:16.5px;line-height:1.6;color:var(--ink);margin:0}
+  .field.read{margin-top:28px}
+  .field.read .h{color:var(--clay)}
+  .field.read .b{font-style:italic;font-size:18px;line-height:1.55}
+
+  .quote{border-left:3px solid var(--clay);background:var(--clay-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:0;font-size:18px;line-height:1.5}
+  .quote .src{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:10px;font-style:normal;line-height:1.5}
+
+  .cal{margin:0}
+  .cal .row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;font-size:16px;border-top:1px solid var(--hair)}
+  .cal .row:first-child{border-top:0}
+  .cal .d{font-weight:600;color:var(--clay);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+
+  .foot{margin-top:50px;padding-top:18px;border-top:1px solid var(--hair-strong);font-size:12.5px;color:var(--faint);line-height:1.6}
+  .foot a{color:var(--clay);text-decoration:none}
+  .foot .nfa{font-style:italic;margin-top:10px;font-family:var(--serif)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <svg class="spark" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g fill="#C9663F"><rect x="11" y="1" width="2" height="22" rx="1"/><rect x="1" y="11" width="22" height="2" rx="1"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(45 12 12)"/><rect x="11" y="1" width="2" height="22" rx="1" transform="rotate(-45 12 12)"/></g></svg>
+    <div>
+      <p class="kicker">AI-Trade · Daily Brief · Macro: neutral</p>
+      <h1 class="title">A third down day for stocks; bitcoin and the privacy coins rally after the close</h1>
+      <p class="meta"><b>31 December 2026</b> · 68 names · benchmark <b>QQQ</b> · data US stocks: Wed 30 Dec close · crypto 06:01 UTC 31 Dec · published 06:06 UTC 31 Dec</p>
+    </div>
+  </header>
+  <hr class="rule">
+
+  <p class="lede">Stocks fell for a third day and the selling was broad: the S&amp;P 500 −0.84%, and all 11 sectors lower (AP). The Fed minutes said almost all members see more rate <em>hikes</em> as likely. The AI-infrastructure names took the worst of it: IREN, CleanSpark, Cipher and MARA fell 6–8%, and CoreWeave lost its Leading band. Crypto went the other way after the US close. Bitcoin rose 5% to ~$51.3k, and Zcash closed above $1,000. The two sets of prices are from different hours, so the miners have not yet traded against bitcoin's rally.</p>
+  <ul class="tldr">
+    <li><b>Wednesday's tape:</b> S&amp;P 500 −0.84% to 7,331, Nasdaq −0.83% to 24,730, Dow −0.98% to 49,963, back under 50,000 (AP). About 86% of S&amp;P stocks fell. Nvidia −2.5% and the chip ETF SMH −1.6% (StockTitan). The S&amp;P must close over 7,344.73 today to avoid a fourth monthly loss in a row (StockTitan).</li>
+    <li><b>Fed minutes (30 Dec):</b> almost all members judged more hikes “likely appropriate”. Futures price ~85% for a 25 bp hike on 26–27 Jan; the 10-year yield is ~5.06% (StockTitan). The regime gate is still <em>neutral</em>.</li>
+    <li><b>Status flips:</b> down — CoreWeave and Eos Leading → Neutral; Powell Leading → Basing; Entegris and NextEra Neutral → Basing. Up — Hyperliquid Basing → Leading, Uniswap Neutral → Leading, Allstate Neutral → Leading.</li>
+    <li><b>Miners and neoclouds:</b> IREN −7.6% (closed on the low), CleanSpark −7.1%, Cipher −6.4%, MARA −5.7%, CoreWeave −4.7%. No company news for any of them (StockTitan). Bitcoin rose ~$3k <em>after</em> they closed (Bitcoin Magazine), so today's open is the real test.</li>
+    <li><b>Crypto:</b> Bitcoin +5.2% to ~$51.3k, still well under its 200-day (~$68.1k). Zcash +10.1% to ~$1,042, Hyperliquid +8.2%, NEAR +8.4%, Uniswap +7.6%. Bittensor −7.0%, closed on its low. We found no dated cause for the altcoin moves.</li>
+    <li><b>Entegris drops out of the leaders:</b> it closed ~$1 under its 200-day (~$142.5), so its grade fell from C to D. Arista stays the only B, and a hot one (heat 86).</li>
+  </ul>
+
+  <div class="sec entry"><span class="dot"></span><h2>Entry Watchlist</h2><span class="sub">momentum gates + fundamental triggers</span></div>
+  <div class="grades">
+    <div class="grade-row"><span class="badge A">A</span><span class="gl"><span class="lab">Leader at a pullback/base — AMD (PEG ~0.23; between its 200-day ~$462 and 50-day ~$482), Amazon (PEG ~1.80)</span> &nbsp; <span class="tk">AMD&nbsp; AMZN</span></span></div>
+    <div class="grade-row"><span class="badge B">B</span><span class="gl"><span class="lab">Leader, extended — Arista (PEG ~1.00; 0.6% under its 52-week high)</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge R">R</span><span class="gl"><span class="lab">Re-rating — Arista: forward EPS +14.1% in 62 days, forward P/E +18.9% (earnings-led, near the multiple-led line)</span> &nbsp; <span class="tk">ANET</span></span></div>
+    <div class="grade-row"><span class="badge V">V</span><span class="gl"><span class="lab">BTC — cheap (MVRV 1.01), not yet above its 200-day (~$68.1k)</span> &nbsp; <span class="tk">BTC</span></span></div>
+  </div>
+
+  <div class="sec plain"><span class="dot"></span><h2>Market backdrop</h2><span class="sub">Wednesday 30 December</span></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Tape · What happened</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">The tape</p><p class="b">Third down day in a row, and the widest so far: all 11 sectors fell (AP). Chips fell less than on Tuesday (SMH −1.6%). Cybersecurity rose after reports that code from two Gemini models was copied (StockTitan; no Google primary source found — unverified). WTI oil −2.6% to ~$76.9 after the EIA stock report. The S&amp;P is ~6.2% under its high; our 68-name universe averages ~58% under its own 60-day highs. That is wide, but the S&amp;P is not near its high, so the index-gap line does not fire.</p></div>
+      <div class="field"><p class="h">Rates and the Fed</p><p class="b">The December minutes leaned hawkish: almost all members saw further hikes as likely. Futures price ~85% for a January hike. Regime gate <em>neutral</em>: high-yield spreads 3.51% (flat over 50 days), 2s10s curve +0.23, VIX 16.8 (up from 15.7). Growth/inflation quadrant still <em>unclear</em>.</p></div>
+      <div class="field"><p class="h">Bitcoin after hours</p><p class="b">BTC went from ~$48.2k at the US close to ~$51.5k later in the evening. Reports point to a developer agreement on post-quantum output types and to short liquidations; one says the cause was “not immediately clear” (Bitcoin Magazine, TokenPost, crypto.news, 30–31 Dec). Spot bitcoin ETFs are on course for their first yearly net outflow, ~$1.7B out in December (Fortune, 28 Dec).</p></div>
+      <div class="field"><p class="h">Chip export law</p><p class="b">No new fact in the window. Reports still differ on the date it takes effect (1 or 2 Jan) and on whether it needs a signature. It keeps the Blackwell ban on China for 18+ months; H200 sales need a licence (SCMP, OPB, 22 Dec).</p></div>
+      <div class="field"><p class="h">GPU rental (F1 watch)</p><p class="b">No new capture (weekly; last 29 Dec): H100 index 3.39 (+10.8% over 4 weeks), B200 8.25 (−11.7%), supply “High”. F1 stays intact on <em>watch</em>. The monthly falsifier check is due tomorrow, 1 Jan.</p></div>
+      <div class="field"><p class="h">Earnings and events</p><p class="b">No universe earnings in the next 7 days. Next hard print: TSMC Q4 on 14 Jan.</p></div>
+      <div class="field"><p class="h">What the smart money is saying (from the wiki)</p><p class="b">No new source since the last brief. Visser's “washout” test on regional banks: KRE $60.10, heat 0, another lower close — no pass or fail yet. IREN's own target (Q1 FY27 release, 5 Nov) is >$4B ARR by the end of this December quarter; that number is the next fact that matters for the neocloud names, not the tape.</p></div>
+    </div>
+  <div class="sec hot"><span class="dot"></span><h2>Run too hot</h2></div>
+    <div class="name hot">
+      <div class="ch"><span class="sdot"></span><span class="nm">ANET · Arista Networks</span><span class="px">$233.24</span></div>
+      <div class="tags"><span class="tag s-hot">Overheated</span><span class="tag">Entry B</span><span class="tag">+0.2%</span><span class="tag">heat 86</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Held up again on a broad down day: +0.2% while the S&amp;P fell 0.84%. Estimates keep rising: forward EPS +14% in about two months.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news. It closed in the bottom fifth of its range. The multiple does part of the work: forward P/E +18.9% over the same window.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~38.5, next-year EPS growth ~39%, forward PEG ~1.00 — its price/earnings divided by expected growth; under ~1 means you pay little for a lot of growth, over ~2 the opposite. Fairly priced for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">Unchanged since the 25-Dec brief (AI back-end networking share gains). Rising estimates mean part of the 2027 ramp is priced, not all of it.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">52-week high ~$234.69 (0.6% above), 21-day ~$213.5 (8% below), 50-day ~$192.5 (the price is 21% above it), 200-day ~$177.3. Normal daily swing ≈ $9.59 (4.1%), calmer than usual for it. Two normal swings down ≈ $214, about the 21-day.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry B: a leader sitting above its short-term averages. Heat 86 is hot, and hot names have historically shown no extra pullback risk. The ~$214 area (21-day and two normal swings) is the first support; a close under it would mean the run has paused. Favours holding the trend read over waiting for a dip.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The cleanest relative-strength chart in the book for a third day.</p></div>
+    </div>
+  <div class="sec lead"><span class="dot"></span><h2>Leading</h2></div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">ZEC · Zcash</span><span class="px">$1,042.25</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+10.1%</span><span class="tag">2.4 ATR</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Back above $1,000, a level it last held in September (24/7 Wall St, 25 Dec). It cleared the 3-Dec high (~$946) and closed in the top 3% of its range. Now 22% above its 200-day and 32% above its 50-day.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">We found no dated cause for this move. The last named drivers (Anthropic's notes on its cryptography, a quantum-resistant upgrade) are from last week. A move of 2.4 normal days on no news can reverse fast; on 23 Dec a +16% spike faded in the same session. Still 37% under its 52-week high (~$1,650). On-chain use stays tiny: TVL ~$2.3M (DefiLlama via the on-chain tracker).</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">No earnings or valuation read for a coin. The wiki thesis is privacy plus Visser's “agent canary”; the market now trades it on quantum-security headlines, which is a different story.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">200-day ~$854 (18% below), 50-day ~$792, 21-day ~$791. Normal daily swing ≈ $82 (7.9%). Two normal swings down ≈ $878.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, because the 12-month trend and lower lows on the longer chart still fail the gate. The price now agrees with the bulls for a second day. A hold above $1,000 into the weekend would be the first sign of a trend, not a spike. Favours waiting for that hold.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A real break of the December range, without a named reason.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">HYPE · Hyperliquid</span><span class="px">$70.06</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+8.2%</span><span class="tag">Basing → Leading</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Momentum +31 in a day; closed at the very top of its range. Fees over 30 days ~$169M, so the market cap is ~8× a year of fees at the current pace (on-chain tracker, 29 Dec). Up ~10% over 30 days while bitcoin fell ~17%.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No dated news found. Fully diluted value is ~4× the market cap, so a large unlock overhang remains. Stablecoins on the chain fell ~4.8% in 30 days.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">No earnings read for a coin. The fee base is real and large; the open question in the wiki is how much of it reaches the token after unlocks.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">200-day ~$71.7 (2.3% above), 50-day ~$65.0, 21-day ~$66.7, 52-week high ~$97.2. Normal daily swing ≈ $3.90 (5.6%). The 200-day is less than half a normal day away.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D (below the 200-day). A close above ~$71.7 would confirm the turn; it can happen on an ordinary day. Until then the Leading flip is a one-day move.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The strongest fundamentals of the coins that moved, one ordinary day from the line that matters.</p></div>
+    </div>
+    <div class="name lead">
+      <div class="ch"><span class="sdot"></span><span class="nm">UNI · Uniswap</span><span class="px">$4.99</span></div>
+      <div class="tags"><span class="tag s-lead">Leading</span><span class="tag">Entry D</span><span class="tag">+7.6%</span><span class="tag">Neutral → Leading</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Fees over 30 days ~$50M; the market cap is ~5× a year of fees (on-chain tracker). The fee switch is real: today's wiki check dates the on-chain execution to 28 Dec 2025 (Cointelegraph, quoting Uniswap Labs).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No dated news found. Still under its 200-day and ~51% under its 52-week high. A 1.6-normal-day move on no news.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">No earnings read for a coin. The burn ties token value to trading volume, so its future depends on DEX volume, which follows the crypto cycle.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">200-day ~$5.24 (5% above), 50-day ~$4.54, 21-day ~$4.44, 52-week high ~$10.27. Normal daily swing ≈ $0.30 (6.1%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D. The 200-day is under one normal day away; a close above it is the confirmation. Until then this is a rally inside a downtrend.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The token with the clearest value link; the price has not confirmed yet.</p></div>
+    </div>
+  <div class="sec base"><span class="dot"></span><h2>Oversold / Basing</h2></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">IREN · IREN</span><span class="px">$13.04</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−7.6%</span><span class="tag">cold</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">IREN's own target is >$4B ARR by the end of this December quarter, from ~$1B after Microsoft accepted Horizon 1 (company releases, 27 Aug and 5 Nov; wiki). Cheap for its growth on the numbers.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news; it fell with the AI-infrastructure group (StockTitan, 30 Dec). Closed on the session low. 81% under its 52-week high, under every average.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~48, next-year EPS growth ~113%, PEG ~0.43 — cheap for its growth, if the ARR ramp arrives.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">If Horizons 2–4 deliver, 2027 revenue is several times 2026, and the price does not discount that. If they slip, the forward P/E is meaningless. The Q2 FY27 report will say which.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$14.0 (8% above), 50-day ~$17.5, 200-day ~$38.1. Normal daily swing ≈ $1.59 (12.2%), ~25% wider than usual. The fall was 0.7 of a normal day.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, on the value list with price not confirmed; cold, and cold names historically fell further. A close back over the 21-day (~$14) is the first step; the 200-day is far away. Favours waiting for the ARR number.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A large percentage fall that is a normal day for this name; the ARR test decides it.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">CRWV · CoreWeave</span><span class="px">$53.82</span></div>
+      <div class="tags"><span class="tag s-base">Neutral</span><span class="tag">Entry D</span><span class="tag">−4.7%</span><span class="tag">Leading → Neutral</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Still above its 50-day (~$50.9) and 21-day (~$51.7). It passed the Nasdaq-100 exit (21 Dec) without a collapse.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news; it fell in the broad AI/chip sell-off (StockTitan, 30 Dec). Closed in the bottom sixth of its range. Higher-for-longer rates hit a debt-funded builder more than most.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E is negative (losses expected), so the PEG screen does not apply. Street growth estimate ~57%.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">Backlog was $104B at Q2 (wiki). The market prices funding risk more than the backlog; the next print is in February.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$50.9 (5% below), 21-day ~$51.7, 200-day ~$83.1. Normal daily swing ≈ $4.80 (8.9%). The 50-day is under one normal day away.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D. A close under the 50-day would undo December's rebound. The trend case is far away at the 200-day.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The flip follows the group; the 50-day is the line to watch.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">TAO · Bittensor</span><span class="px">$152.44</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−7.0%</span><span class="tag">−2.3 ATR</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">A burn mechanism (V508) reportedly went live in late December (OpenTensor post via CoinMarketCap; undated — unverified).</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">Fell 2.3 normal days and closed on its low, while bitcoin rose 5%. We found no dated cause. Under every average and 53% under its 52-week high.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">No earnings read for a coin. The wiki question — is it a network with paying demand or a token router — is still open.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">21-day ~$168 (10% above), 50-day ~$174, 200-day ~$219. Normal daily swing ≈ $11.76 (7.7%), ~18% wider than usual.</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, cold. Falling on a strong crypto day is relative weakness. No setup until it gets back over the 21-day.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">The one coin that fell on bitcoin's up day.</p></div>
+    </div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">POWL · Powell Industries</span><span class="px">$157.20</span></div>
+      <div class="tags"><span class="tag s-base">Basing</span><span class="tag">Entry D</span><span class="tag">−2.7%</span><span class="tag">Leading → Basing</span></div>
+      <div class="field"><p class="h">Bullish</p><p class="b">Backlog nearly doubled at the FQ4 print (16 Nov; wiki). Cheap for its growth.</p></div>
+      <div class="field"><p class="h">Bearish</p><p class="b">No company news. Momentum −26 in a day; the 1-Dec Leading move with electrical-equipment peers has round-tripped. Closed low in its range.</p></div>
+      <div class="field"><p class="h">Valuation</p><p class="b">Forward P/E ~16.2, next-year EPS growth ~24%, PEG ~0.67 — cheap for its growth.</p></div>
+      <div class="field"><p class="h">Forward view</p><p class="b">Grid and data-centre switchgear demand is in the backlog; the price is ~51% under its 52-week high, so the market does not pay for it now.</p></div>
+      <div class="field"><p class="h">Levels</p><p class="b">50-day ~$157.5 (on it), 21-day ~$161.8, 200-day ~$210.8. Normal daily swing ≈ $8.62 (5.5%).</p></div>
+      <div class="field"><p class="h">Setup</p><p class="b">Entry D, on the value list with price not confirmed. It sits on its 50-day; a close under it ends the December base. The 200-day (~$211) is the confirmation line.</p></div>
+      <div class="field read"><p class="h">Read</p><p class="b">A label that follows the group again. Cheap; the price still disagrees.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>Entry watchlist notes</h2></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Grades · What moved</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Leaders</p><p class="b">A: AMD, Amazon. B: Arista. C: none — Entegris closed under its 200-day (~$142.5 vs $141.54) and fell to D. The universe is unchanged (68 names), so grade moves are price moves.</p></div>
+      <div class="field"><p class="h">Strong and still cheap-ish</p><p class="b">AMD (PEG ~0.23), Arista (~1.00).</p></div>
+      <div class="field"><p class="h">Re-rating (row R)</p><p class="b">Arista: estimates +14.1% in 62 days; forward P/E +18.9%. Thresholds are judgement, not backtested (forward-EPS history starts 15 Jun 2026).</p></div>
+      <div class="field"><p class="h">Cheap for its growth, and the price agrees</p><p class="b">Broadcom only (PEG ~0.23; above its 200-day ~$369, Leading).</p></div>
+      <div class="field"><p class="h">Cheap for its growth, price not confirmed</p><p class="b">33 names. AI-compute names: Nvidia (200-day ~$197), TSMC (~$400), ASML, Dell, Marvell, Lumentum, Astera Labs, Lam, Applied, KLA, Google, Vertiv, GE Vernova, Entegris (~$142.5, the closest), IREN, Powell. Cycle-sensitive memory/storage (SanDisk, Seagate, WD) and small-base names (MP, UUUU, AAOI) are not cheap on PEG alone. Most are cold — historically these fell further.</p></div>
+      <div class="field"><p class="h">Caveat</p><p class="b">Grades run on the exported trend fields (200-day, 50/200 cross, 12-month return, EMA pullback zone). A timing lens, not a verdict on the business.</p></div>
+    </div>
+  <div class="sec plain"><span class="dot"></span><h2>What changed today</h2></div>
+    <div class="name base">
+      <div class="ch"><span class="sdot"></span><span class="nm">Changes · Signal changes</span></div>
+      <div class="tags"></div>
+      <div class="field"><p class="h">Status flips</p><p class="b">Down: CoreWeave, Eos Leading → Neutral; Powell Leading → Basing; Entegris, NextEra Neutral → Basing. Up: Hyperliquid Basing → Leading; Uniswap, Allstate Neutral → Leading.</p></div>
+      <div class="field"><p class="h">Biggest moves</p><p class="b">Up: Zcash +10.1%, NEAR +8.4%, Hyperliquid +8.2%, Uniswap +7.6%, Wolfspeed +6.3% (no news in the window), Bitcoin +5.2%. Down: USA Rare Earth −8.4% (no news), IREN −7.6%, CleanSpark −7.1%, Bittensor −7.0%, Cipher −6.4%, Eos −6.2% (no news), MARA −5.7%, CoreWeave −4.7%, Chemours −4.6%.</p></div>
+      <div class="field"><p class="h">Quiet today</p><p class="b">NVDA, TSLA, GOOGL, AMZN, TSM, ASML, LRCX, AMAT, KLAC, AVGO, AMD, MRVL, QCOM, ARM, INTC, ALAB, MU, SNDK, WDC, STX, MP, UUUU, CC, SOLS, WOLF, GLW, ENTG, STLD, Q, VRT, DELL, LITE, COHR, AAOI, GEV, ENR.DE, ETN, FLNC, SOL, MARA, CRCL, HOOD, NEAR, AR, NBIS, CIFR, CLSK, ENPH, FSLR, NXT, BE, EOSE, NEE, CEG, TRV, ALL, CB, KRE, USAR</p></div>
+    </div>
+
+
+
+  <div class="sec plain"><span class="dot"></span><h2>Catalyst Calendar</h2><span class="sub">next ~2 weeks</span></div>
+  <div class="cal">
+    <div class="row key"><span class="d">Thu 31 Dec</span><span>Jobless claims, 08:30 ET (not moved for the holiday; prior week 181K). Last US trading day of 2026; the S&amp;P needs a close over 7,344.73 to avoid a fourth monthly loss (StockTitan).</span></div>
+    <div class="row key"><span class="d">Fri 1 Jan</span><span>US markets closed (AP). Chip export law effective date (reports differ: 1 or 2 Jan). HBM annual price reset (Micron call, secondary). Monthly falsifier check due.</span></div>
+    <div class="row"><span class="d">Mon 4 Jan</span><span>ISM Manufacturing (first business day; unverified). IonQ joins the S&amp;P MidCap 400 (Yahoo). TSMC quiet period starts.</span></div>
+    <div class="row key"><span class="d">Tue 5 Jan</span><span>CES: <b>AMD press conference</b> 10:00 PT; Intel 15:00 PT (CTA; schedule may change).</span></div>
+    <div class="row"><span class="d">6–9 Jan</span><span>CES show floor. Lisa Su and Nvidia's Nick Parker at Lenovo's keynote, 6 Jan 17:00 PT. No Jensen Huang keynote listed.</span></div>
+    <div class="row"><span class="d">Fri 8 Jan</span><span>December jobs report, 08:30 ET (BLS).</span></div>
+    <div class="row"><span class="d">~Sat 10 Jan</span><span>TSMC December sales (usual timing; unverified).</span></div>
+    <div class="row"><span class="d">Wed 13 Jan</span><span>December CPI, 08:30 ET (BLS).</span></div>
+    <div class="row key"><span class="d">Thu 14 Jan</span><span><b>TSMC Q4 2026 earnings</b>, 14:00 Taiwan time (TSMC investor page).</span></div>
+    <div class="row"><span class="d">26–27 Jan</span><span>FOMC; ~85% priced for a 25 bp hike.</span></div>
+  </div>
+
+  <footer class="foot"><b>How to read this:</b> Neutral, balanced read — bull and bear side by side. The <b>Setup</b> lines are opinions on risk/reward and timing to weigh for yourself, not directives; the call is yours.<br><br><b>Score key:</b> <b>Heat</b> 0 = far below its highs and its 50-day (damaged; such names historically fell further), 100 = a strong run near its highs (historically no extra pullback risk). <b>Momentum</b> = strength of the recent up-move. <b>Status</b>: Leading = strong and healthy; Overheated = strong and stretched (not a pullback signal); Basing = weak, not yet a bottom; Neutral = no clear signal. <b>ATR</b> = the name's normal daily swing. <b>Forward PEG</b> = forward P/E divided by expected growth; under ~1 = little paid for a lot of growth, over ~2 = the opposite.<br><br><b>Sources:</b> Signal-Model signal file (US stocks: Wed 30 Dec close; crypto 06:01 UTC 31 Dec), FRED, GPU rental capture (29 Dec), on-chain tracker (29 Dec; DefiLlama, CoinGecko), AP, StockTitan, Bitcoin Magazine, TokenPost, crypto.news, Fortune, 24/7 Wall St, SCMP, OPB, CTA, BLS, TSMC, The Block, Cointelegraph, IREN releases. Unverified: Gemini code-copy report; TAO V508 burn date; ISM and TSMC-sales dates; export-law effective day.<div class="nfa">Not financial advice — this surfaces signals to inform your own decisions.</div></footer>
+</div>
+</body>
+</html>
